@@ -1,0 +1,4241 @@
+{
+  "epics": [
+    {
+      "key": "EP-851",
+      "title": "Migrate Trade Flow Processing",
+      "description": "End-to-end trade ticket processing including submission, approval, validation, and compliance",
+      "scenario_count": 563,
+      "selenium3_paths": [
+        "frontEnd/tradeTicket2gP"
+      ],
+      "selenium3_tags": [
+        "DE1389",
+        "US5493",
+        "userRights",
+        "US7562",
+        "US3532",
+        "regression02_050",
+        "integration01_018",
+        "regression03_056",
+        "regression01_058",
+        "US6474",
+        "regression02_027",
+        "US6574",
+        "US7093",
+        "frontend017",
+        "US3941",
+        "US7198",
+        "2gP",
+        "US13897",
+        "DE1632",
+        "custodyFred"
+      ],
+      "story_count": 59
+    },
+    {
+      "key": "EP-852",
+      "title": "Migrate Matrix Interface Management",
+      "description": "Customer-facing matrix pages for account, entity, fund, and trade management",
+      "scenario_count": 475,
+      "selenium3_paths": [
+        "frontEnd/accountMatrix",
+        "frontEnd/entityMatrix",
+        "frontEnd/fundMatrix",
+        "frontEnd/tradeMatrix"
+      ],
+      "selenium3_tags": [
+        "DE2310",
+        "US2864",
+        "entityGainLossReports",
+        "regression03_030",
+        "US8470",
+        "DE2106",
+        "US5523",
+        "portalTransparencyPlus",
+        "fundMatrix",
+        "US8195",
+        "DE1929",
+        "regression03_018",
+        "frontend013",
+        "run",
+        "nextGenDataValidation",
+        "frontend017",
+        "frontend016",
+        "2gP",
+        "isolated01_002",
+        "groupTogetherCurrencyMods"
+      ],
+      "story_count": 51
+    },
+    {
+      "key": "EP-853",
+      "title": "Migrate Admin Transaction Operations",
+      "description": "Administrative transaction console for transaction management and oversight",
+      "scenario_count": 1482,
+      "selenium3_paths": [
+        "admin/transactionConsole"
+      ],
+      "selenium3_tags": [
+        "regression04_011",
+        "regression01_058",
+        "regression04_023",
+        "US4182",
+        "US6444",
+        "regression01_010",
+        "DE1198",
+        "autoPayTicketAdmin",
+        "regression01_034",
+        "US4519",
+        "regression01_030",
+        "VNAV",
+        "regression02_002",
+        "US4480",
+        "DE1905",
+        "US3072",
+        "regression02_004",
+        "US3582",
+        "US3302",
+        "clearing"
+      ],
+      "story_count": 150
+    },
+    {
+      "key": "EP-854",
+      "title": "Migrate Admin Fund Configuration",
+      "description": "Administrative fund management, profiles, and company configuration",
+      "scenario_count": 426,
+      "selenium3_paths": [
+        "admin/fundConsole",
+        "admin/fundProfileConsole",
+        "admin/fundCompanyConsole"
+      ],
+      "selenium3_tags": [
+        "US6148",
+        "regression03_050",
+        "fundCompany",
+        "US6158",
+        "US5875",
+        "US5002",
+        "DE1985",
+        "US3057",
+        "mfv",
+        "US7103",
+        "regression03_018",
+        "regression04_034",
+        "regression02_032",
+        "US6008",
+        "US9615",
+        "US4403",
+        "US4353",
+        "regression03_013",
+        "US3067",
+        "portalCompliance"
+      ],
+      "story_count": 45
+    },
+    {
+      "key": "EP-855",
+      "title": "Migrate Admin Account Configuration",
+      "description": "Administrative account creation, management, and configuration",
+      "scenario_count": 564,
+      "selenium3_paths": [
+        "admin/accountConsole"
+      ],
+      "selenium3_tags": [
+        "DE1552",
+        "US5493",
+        "US7868",
+        "US8032",
+        "regression02_007",
+        "US6673",
+        "US4984",
+        "DIRECT",
+        "DE1510",
+        "US10648",
+        "US8182Interest",
+        "DE1594",
+        "manageCustodyChan",
+        "DE1560",
+        "CLEARING",
+        "US4190",
+        "US14765",
+        "US5066",
+        "regression03_038",
+        "US4224"
+      ],
+      "story_count": 59
+    }
+  ],
+  "stories": [
+    {
+      "key": "ST-851",
+      "epic_key": "EP-851",
+      "title": "Migrate Trade Ticket Tracking - Part 1",
+      "points": 5,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/trade_ticket_tracking.feature"
+      ],
+      "selenium3_tags": [
+        "US5696",
+        "2gP",
+        "regression04_008"
+      ],
+      "account_types": [],
+      "fund_types": [],
+      "test_types": [
+        "Redemption",
+        "Purchase"
+      ],
+      "example_scenarios": [
+        "End to End Trade Ticket Tracking - Account Matrix - Purchase",
+        "End to End Trade Ticket Tracking - Account Matrix - Redemption",
+        "End to End Trade Ticket Tracking - Account MO - Purchase",
+        "End to End Trade Ticket Tracking - Account MO - Redemption",
+        "End to End Trade Ticket Tracking - Account Subgrid - Purchase"
+      ]
+    },
+    {
+      "key": "ST-852",
+      "epic_key": "EP-851",
+      "title": "Migrate Trade Ticket Tracking - Part 2",
+      "points": 5,
+      "scenario_count": 8,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/trade_ticket_tracking.feature"
+      ],
+      "selenium3_tags": [
+        "US5696",
+        "2gP",
+        "regression04_008"
+      ],
+      "account_types": [],
+      "fund_types": [],
+      "test_types": [
+        "Redemption",
+        "Purchase"
+      ],
+      "example_scenarios": [
+        "End to End Trade Ticket Tracking - Fund MO - Purchase",
+        "End to End Trade Ticket Tracking - Fund MO - Redemption",
+        "End to End Trade Ticket Tracking - Trade Ledger Purchase",
+        "End to End Trade Ticket Tracking - Trade Ledger Redemption",
+        "End to End Trade Ticket Tracking - Admin Repair Purchase"
+      ]
+    },
+    {
+      "key": "ST-853",
+      "epic_key": "EP-851",
+      "title": "Migrate General Trade Processing - Part 1",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/tradeTicketValidation/fica_trade_ticket_validation.feature",
+        "frontEnd/tradeTicket2gP/tradeTicketValidation/custody_trade_ticket_validation.feature",
+        "frontEnd/tradeTicket2gP/tradeTicketValidation/Clearing_trade_ticket_validation.feature",
+        "frontEnd/tradeTicket2gP/deleteTransaction/frontend_clearing_delete_transaction.feature",
+        "frontEnd/tradeTicket2gP/deleteTransaction/sales_rep_delete_transaction.feature",
+        "frontEnd/tradeTicket2gP/tradeTicketValidation/360T_time_deposit_validation.feature",
+        "frontEnd/tradeTicket2gP/deleteTransaction/frontend_fica_delete_transaction.feature"
+      ],
+      "selenium3_tags": [
+        "regression01_058",
+        "regression03_017",
+        "regression02_024",
+        "US4991",
+        "frontendNA",
+        "frontend017",
+        "DE1478",
+        "US1409",
+        "deleteTransaction",
+        "2gP",
+        "salesRep",
+        "frontend008",
+        "regression03_026",
+        "frontend005",
+        "regression04_018"
+      ],
+      "account_types": [
+        "FICA"
+      ],
+      "fund_types": [
+        "MMF"
+      ],
+      "test_types": [],
+      "example_scenarios": [
+        "User is able to delete a fica transaction",
+        "I am able to delete another users draft ticket",
+        "I am not able to delete another users draft ticket if I do not have rights",
+        "Sales Rep user is not able to delete mmf transactions",
+        "Sales Rep user is not able to delete fica transactions"
+      ]
+    },
+    {
+      "key": "ST-854",
+      "epic_key": "EP-851",
+      "title": "Migrate General Trade Processing - Part 2",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/editTransaction/clearing_frontend_edit_transaction.feature",
+        "frontEnd/tradeTicket2gP/tradeTicketValidation/Clearing_trade_ticket_validation.feature",
+        "frontEnd/tradeTicket2gP/fullRedemption/clearing_vnav_fullRedemption.feature",
+        "frontEnd/tradeTicket2gP/submitAll/custody_submit.feature",
+        "frontEnd/tradeTicket2gP/whiteLabel/tt_white_label.feature",
+        "frontEnd/tradeTicket2gP/sdbf/sdbf_user_txport.feature",
+        "frontEnd/tradeTicket2gP/tradeTicketValidation/compliance_rule_trade_ticket_validation.feature"
+      ],
+      "selenium3_tags": [
+        "US5493",
+        "US6667",
+        "whiteLabel",
+        "US7768",
+        "frontend019",
+        "regression02_026",
+        "US6565",
+        "US4404",
+        "submitAll",
+        "US3333",
+        "clearingFred",
+        "regression03_017",
+        "custody",
+        "regression02_024",
+        "US7197"
+      ],
+      "account_types": [
+        "CUSTODY",
+        "CLEARING"
+      ],
+      "fund_types": [
+        "VNAV",
+        "SNAV"
+      ],
+      "test_types": [
+        "Exchange"
+      ],
+      "example_scenarios": [
+        "Verify a trade ticket with VNAV and SNAV in the ticket",
+        "Clearing - Trading Account associated with 2 EBAs but does not have a default bank (Net Zero Order)",
+        "All Rules Violated",
+        "TxPort, flipping back and forth between fund types, everything shows correctly",
+        "Trade Ticket shows correct white label logo for partners"
+      ]
+    },
+    {
+      "key": "ST-855",
+      "epic_key": "EP-851",
+      "title": "Migrate General Trade Processing - Part 3",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/editTransaction/clearing_frontend_edit_transaction.feature",
+        "frontEnd/tradeTicket2gP/editTransaction/edit_transaction_change_fund.feature",
+        "frontEnd/tradeTicket2gP/editTransaction/sales_rep_edit_transaction.feature",
+        "frontEnd/tradeTicket2gP/editTransaction/fica_frontend_edit_transaction.feature",
+        "frontEnd/tradeTicket2gP/approveTransaction/demand_deposit_approve_transaction.feature"
+      ],
+      "selenium3_tags": [
+        "US5493",
+        "regression03_055",
+        "regression02_024",
+        "frontend017",
+        "frontendNA",
+        "txPort",
+        "deleteTransaction",
+        "US1409",
+        "2gP",
+        "salesRep",
+        "regression03_026",
+        "US9157",
+        "US4919",
+        "frontend",
+        "tradeTicket"
+      ],
+      "account_types": [
+        "FICA"
+      ],
+      "fund_types": [
+        "VNAV",
+        "SNAV",
+        "MMF"
+      ],
+      "test_types": [],
+      "example_scenarios": [
+        "Verify Entity Banks can be edited when the Entity Banks have the same name, but are from different accounts",
+        "I am not able to delete another users draft ticket if I do not have rights",
+        "The user edits the expired transaction date and the transaction is now Draft",
+        "Sales Rep user is not able to edit mmf transactions",
+        "Sales Rep user is not able to edit fica transactions"
+      ]
+    },
+    {
+      "key": "ST-856",
+      "epic_key": "EP-851",
+      "title": "Migrate General Trade Processing - Part 4",
+      "points": 2,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/wirePort/clearing_wire_port.feature",
+        "frontEnd/tradeTicket2gP/approveTransaction/demand_deposit_approve_transaction.feature",
+        "frontEnd/tradeTicket2gP/wireTesting/fica_wire_testing.feature"
+      ],
+      "selenium3_tags": [
+        "DE1389",
+        "regression02_027",
+        "regression03_055",
+        "DE2662",
+        "frontend019",
+        "FICA",
+        "US3941",
+        "regression02_026",
+        "frontend020",
+        "wirePort",
+        "US9157",
+        "frontend",
+        "txPort",
+        "2gP"
+      ],
+      "account_types": [
+        "FICA"
+      ],
+      "fund_types": [],
+      "test_types": [],
+      "example_scenarios": [
+        "Confirmation message with FID deposits and withdrawals",
+        "Demand Deposit verify criteria_trade_method_name",
+        "Verify enabled AutoPay text is displayed on the Wire Port",
+        "Verify AutoPay row does not show in the wire port when AutoPay is disabled",
+        "Verify AutoPay row is not displayed on the Wire Port for an order that will send no MT messages (Message agility)"
+      ]
+    },
+    {
+      "key": "ST-857",
+      "epic_key": "EP-851",
+      "title": "Migrate General Trade Processing - Part 5",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/wireTesting/custody_wire_testing.feature",
+        "frontEnd/tradeTicket2gP/wireTesting/fica_wire_testing.feature"
+      ],
+      "selenium3_tags": [
+        "regression02_027",
+        "frontend007",
+        "US3532",
+        "FICA",
+        "custody",
+        "US3941",
+        "regression01_049",
+        "frontend020",
+        "frontend",
+        "2gP"
+      ],
+      "account_types": [
+        "FICA",
+        "CUSTODY"
+      ],
+      "fund_types": [],
+      "test_types": [],
+      "example_scenarios": [
+        "I am able to verify Wire Information on an account with 2 banks, 1 is a default (Also account has nickname text displaying)",
+        "I am able to verify Wire Information on an account with 2 banks, neither is a default",
+        "I am able to verify Wire Information on an account with 2 banks, neither is a default. User Gets error message then proceeds",
+        "I am able to verify Wire Information on an account with 2 banks, 1 is a default. Users selects the non default bank account",
+        "I am able to verify Wire Information on an account with 2 banks, 1 is a default. Users selects the non default bank account"
+      ]
+    },
+    {
+      "key": "ST-858",
+      "epic_key": "EP-851",
+      "title": "Migrate General Trade Processing - Part 6",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/wireTesting/sales_rep_wire_testing.feature",
+        "frontEnd/tradeTicket2gP/orderGrouping/custody_order_grouping.feature",
+        "frontEnd/tradeTicket2gP/autoPayButton/sales_rep_auto_pay_ticket_2gp.feature"
+      ],
+      "selenium3_tags": [
+        "salesRep",
+        "regression03_036",
+        "regression03_026",
+        "frontend",
+        "frontendNA",
+        "US3302",
+        "US4919",
+        "2gP",
+        "tradeTicket"
+      ],
+      "account_types": [],
+      "fund_types": [],
+      "test_types": [
+        "Exchange"
+      ],
+      "example_scenarios": [
+        "The \"Wire Loaded\" feature displays on ticket for all account types",
+        "Verify a Sales Rep user cannot see the ENABLE AUTOPAY and DISABLE AUTOPAY buttons",
+        "Ensure two transactions with trade method \"JPM Services\" go into the same order",
+        "Ensure two transactions with trade method \"JPM Services\" go into the same order",
+        "Ensure two transactions with trade method \"JPM London\" go into the same order"
+      ]
+    },
+    {
+      "key": "ST-859",
+      "epic_key": "EP-851",
+      "title": "Migrate General Trade Processing - Part 7",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/exportTicket/deposits_export_ticket.feature",
+        "frontEnd/tradeTicket2gP/approveTicket/custody_approve.feature",
+        "frontEnd/tradeTicket2gP/exportTicket/MMF_export_ticket.feature",
+        "frontEnd/tradeTicket2gP/exportTicket/fica_export_ticket.feature",
+        "frontEnd/tradeTicket2gP/cutoffTesting/demand_deposit_cutoff_schedule.feature",
+        "frontEnd/tradeTicket2gP/orderGrouping/custody_order_grouping.feature"
+      ],
+      "selenium3_tags": [
+        "regression01_037",
+        "US9338",
+        "US3302",
+        "regression02_025",
+        "US3333",
+        "US4167",
+        "regression02_024",
+        "frontend017",
+        "frontendNA",
+        "ignore",
+        "techDebt",
+        "2gP",
+        "approveTicket",
+        "DemandDeposit",
+        "regression03_036"
+      ],
+      "account_types": [
+        "FICA"
+      ],
+      "fund_types": [],
+      "test_types": [
+        "Exchange"
+      ],
+      "example_scenarios": [
+        "Ensure two transactions with all criteria expected for an exchange except equal amounts go into a single order",
+        "User gets 404 for export of ticket for which they don't have rights",
+        "Export a Deposit with no early withdrawal",
+        "Export a Maturity Date Withdrawal with no early withdrawal",
+        "Export a Deposit with an early Withdrawal"
+      ]
+    },
+    {
+      "key": "ST-860",
+      "epic_key": "EP-851",
+      "title": "Migrate General Trade Processing - Part 8",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/approveTicket/clearing_approve_ticket.feature",
+        "frontEnd/tradeTicket2gP/approveTicket/fica_approve_ticket.feature"
+      ],
+      "selenium3_tags": [
+        "US3935",
+        "regression01_037",
+        "approveTicket",
+        "FICA",
+        "regression02_024",
+        "US6754",
+        "frontend017",
+        "DE1523",
+        "frontend",
+        "US1409",
+        "2gP",
+        "tradeTicket",
+        "frontend018"
+      ],
+      "account_types": [
+        "FICA"
+      ],
+      "fund_types": [],
+      "test_types": [],
+      "example_scenarios": [
+        "FICA and MM, separate orders, same ticket",
+        "The available balance for withdrawals deducts pending withdrawals",
+        "No duplicates allowed",
+        "edit popup headers buttons are no longer images for Fica D/W",
+        "I am able to verify Wire Information on an account with 1 bank account setup that is not a default"
+      ]
+    },
+    {
+      "key": "ST-861",
+      "epic_key": "EP-851",
+      "title": "Migrate General Trade Processing - Part 9",
+      "points": 2,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/asnavIntegrations/asnav_reval.feature",
+        "frontEnd/tradeTicket2gP/transactionPricing/custody_vnav_transactionPricing.feature",
+        "frontEnd/tradeTicket2gP/pageStatus/page_status.feature",
+        "frontEnd/tradeTicket2gP/tradeRights/sales_rep_account_rights_trade_ticket.feature",
+        "frontEnd/tradeTicket2gP/tradeRights/fica_account_rights_trade_ticket.feature"
+      ],
+      "selenium3_tags": [
+        "userRights",
+        "DE2107",
+        "frontend019",
+        "regression03_056",
+        "regression02_026",
+        "frontendNA",
+        "regression03_024",
+        "2gP",
+        "DE1632",
+        "custodyFred",
+        "DE2129",
+        "approveTicket",
+        "salesRep",
+        "US4069",
+        "US4491"
+      ],
+      "account_types": [
+        "FICA",
+        "CUSTODY"
+      ],
+      "fund_types": [
+        "VNAV",
+        "SNAV"
+      ],
+      "test_types": [
+        "Exchange"
+      ],
+      "example_scenarios": [
+        "Reval integrations use Current Price for ASNAV Transactions",
+        "A VNAV Exchange once priced displays the transaction price box - Custody",
+        "Ensure the Trade Ticket does not get a 500 error when grouped trades are added to an existing ticket",
+        "Verify a sales rep user cannot create a FICA tx for an account that the user only has view rights",
+        "Verify a sales rep user cannot enter a URL and view a ticket for which they don't have rights"
+      ]
+    },
+    {
+      "key": "ST-862",
+      "epic_key": "EP-851",
+      "title": "Migrate General Trade Processing - Part 10",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/orderAndTicketNotes/sales_rep_trade_ticket_order_and_ticket_notes.feature",
+        "frontEnd/tradeTicket2gP/tradeRights/fica_account_rights_trade_ticket.feature",
+        "frontEnd/tradeTicket2gP/orderAndTicketNotes/mmf_trade_ticket_order_and_ticket_notes.feature",
+        "frontEnd/tradeTicket2gP/orderAndTicketNotes/fica_trade_ticket_order_and_ticket_notes.feature"
+      ],
+      "selenium3_tags": [
+        "US3935",
+        "US3842",
+        "userRights",
+        "regression02_038",
+        "salesRep",
+        "US4069",
+        "frontend019",
+        "FICA",
+        "regression03_026",
+        "DE1567",
+        "US4919",
+        "regression02_026",
+        "frontendNA",
+        "frontend",
+        "2gP"
+      ],
+      "account_types": [
+        "FICA"
+      ],
+      "fund_types": [
+        "MMF"
+      ],
+      "test_types": [],
+      "example_scenarios": [
+        "Verify a user can enter a URL and view a ticket for which they do have rights",
+        "Verify a user can enter a URL and view only orders for which they do have rights",
+        "Verify a user can enter a URL and view only orders for which they do have rights",
+        "Order and Ticket notes are visible after being added by a user.",
+        "User initiates deposit"
+      ]
+    },
+    {
+      "key": "ST-863",
+      "epic_key": "EP-851",
+      "title": "Migrate Redemption Transaction Processing - Part 1",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/tradeTicketValidation/custody_trade_ticket_validation.feature",
+        "frontEnd/tradeTicket2gP/tradeTicketValidation/Clearing_trade_ticket_validation.feature",
+        "frontEnd/tradeTicket2gP/tradeTicketValidation/direct_trade_ticket_validation.feature",
+        "frontEnd/tradeTicket2gP/fullRedemption/clearing_vnav_fullRedemption.feature",
+        "frontEnd/tradeTicket2gP/fullRedemption/direct_vnav_fullRedemption.feature"
+      ],
+      "selenium3_tags": [
+        "DE2129",
+        "directFred",
+        "US4404",
+        "regression02_038",
+        "clearingFred",
+        "regression03_017",
+        "vnavFred",
+        "regression02_039",
+        "DE1478",
+        "regression02_024",
+        "US4991",
+        "frontendNA",
+        "frontend017",
+        "frontend",
+        "2gP"
+      ],
+      "account_types": [
+        "DIRECT",
+        "CUSTODY",
+        "CLEARING"
+      ],
+      "fund_types": [
+        "VNAV"
+      ],
+      "test_types": [
+        "Redemption"
+      ],
+      "example_scenarios": [
+        "Verify \"available balance\" no longer in various Direct Redemptions",
+        "Verify \"available balance\" no longer in various Direct Redemptions",
+        "Verify \"available balance\" no longer in various Custody Redemptions",
+        "Verify \"available balance\" no longer in various Clearing Redemptions",
+        "Double redemption (partial/\u201ceffective\u201d full), entered out of chronological order"
+      ]
+    },
+    {
+      "key": "ST-864",
+      "epic_key": "EP-851",
+      "title": "Migrate Redemption Transaction Processing - Part 2",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/cutoffTesting/clearing_vnav.feature",
+        "frontEnd/tradeTicket2gP/cutoffTesting/custody_vnav.feature",
+        "frontEnd/tradeTicket2gP/orderGrouping/custody_order_grouping.feature",
+        "frontEnd/tradeTicket2gP/fullRedemption/custody_vnav_fullRedemption.feature"
+      ],
+      "selenium3_tags": [
+        "custodyFred",
+        "regression04_050",
+        "US4404",
+        "frontEndCutoffTesting",
+        "txPort",
+        "regression04_058",
+        "regression03_036",
+        "US4405",
+        "vnavFred",
+        "regression02_039",
+        "submit",
+        "frontendNA",
+        "US3302",
+        "frontend",
+        "US4005"
+      ],
+      "account_types": [
+        "CUSTODY",
+        "CLEARING"
+      ],
+      "fund_types": [
+        "VNAV"
+      ],
+      "test_types": [
+        "Redemption"
+      ],
+      "example_scenarios": [
+        "Double redemption (partial/\u201ceffective\u201d full), entered out of chronological order",
+        "Double redemption (partial/\u201cexplicit\u201d full), entered out of chronological order - partial redemption amount fails as it exceeds available balance.",
+        "Double redemption (partial/full), entered for the same trade date",
+        "Ensure two partial redemptions with Custody UB Domestic go into the same order",
+        "CLEARING - JPM Services - Redemption - No Early Cutoff - No Early Fund Cutoff - No Disabled Strikes"
+      ]
+    },
+    {
+      "key": "ST-865",
+      "epic_key": "EP-851",
+      "title": "Migrate Redemption Transaction Processing - Part 3",
+      "points": 3,
+      "scenario_count": 8,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/cutoffTesting/direct_vnav.feature",
+        "frontEnd/tradeTicket2gP/transactionPricing/clearing_vnav_transactionPricing.feature",
+        "frontEnd/tradeTicket2gP/transactionPricing/custody_vnav_transactionPricing.feature",
+        "frontEnd/tradeTicket2gP/tradeRights/sales_rep_account_rights_trade_ticket.feature",
+        "frontEnd/tradeTicket2gP/tradeRights/fica_account_rights_trade_ticket.feature",
+        "frontEnd/tradeTicket2gP/transactionPricing/direct_vnav_transactionPricing.feature"
+      ],
+      "selenium3_tags": [
+        "userRights",
+        "frontend019",
+        "regression02_026",
+        "frontEndCutoffTesting",
+        "eert",
+        "clearingFred",
+        "frontendNA",
+        "regression03_024",
+        "techDebt",
+        "2gP",
+        "DE1632",
+        "custodyFred",
+        "DE2129",
+        "salesRep",
+        "US4069"
+      ],
+      "account_types": [
+        "DIRECT",
+        "CUSTODY",
+        "CLEARING"
+      ],
+      "fund_types": [
+        "VNAV"
+      ],
+      "test_types": [
+        "Redemption"
+      ],
+      "example_scenarios": [
+        "DIRECT - Redemption - No Early Cutoff - No Early Fund Cutoff - No Disabled Strikes - T+1 Strike",
+        "DIRECT - Redemption - No Early Cutoff - Yes Early Fund Cutoff - No Disabled Strikes - T+1 Strike",
+        "DIRECT - Redemption - No Early Cutoff - No Early Fund Cutoff - Yes Disabled Strikes - T+1 Strike",
+        "A VNAV Redemption once priced displays the transaction price box - Clearing",
+        "A VNAV Redemption once priced displays the transaction price box - Custody"
+      ]
+    },
+    {
+      "key": "ST-866",
+      "epic_key": "EP-851",
+      "title": "Migrate Trade Ticket Validation - Part 1",
+      "points": 5,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/tradeTicketValidation/sales_rep_trade_ticket_validation.feature",
+        "frontEnd/tradeTicket2gP/tradeTicketValidation/Clearing_trade_ticket_validation.feature"
+      ],
+      "selenium3_tags": [
+        "salesRep",
+        "DE1887",
+        "US4919",
+        "regression02_024",
+        "frontend017",
+        "frontendNA",
+        "DE1478",
+        "regression03_023",
+        "frontend",
+        "2gP",
+        "tradeTicket"
+      ],
+      "account_types": [
+        "CLEARING"
+      ],
+      "fund_types": [
+        "VNAV"
+      ],
+      "test_types": [
+        "Redemption",
+        "Purchase"
+      ],
+      "example_scenarios": [
+        "Validate a VNAV Purchase Trade Ticket - Happy Path - Dual Auth Account",
+        "Validate a VNAV Redemption Trade Ticket - Happy Path - Dual Auth Account",
+        "Validate Estimated Full Redemption Amount Displays Accurately",
+        "Clearing - Validate the fund identifier SEDOL is not shown in the Fund ID section",
+        "Clearing - Validate the fund identifier Fund No. is shown in the Fund ID section"
+      ]
+    },
+    {
+      "key": "ST-867",
+      "epic_key": "EP-851",
+      "title": "Migrate Trade Ticket Validation - Part 2",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/fullRedemption/clearing_vnav_fullRedemption.feature",
+        "frontEnd/tradeTicket2gP/submitAll/mobile_notification_invalidate_token.feature",
+        "frontEnd/tradeTicket2gP/fullRedemption/direct_vnav_fullRedemption.feature",
+        "frontEnd/tradeTicket2gP/sdbf/sdbf_user_txport.feature",
+        "frontEnd/tradeTicket2gP/tradeTicketValidation/compliance_rule_trade_ticket_validation.feature",
+        "frontEnd/tradeTicket2gP/fullRedemption/custody_vnav_fullRedemption.feature"
+      ],
+      "selenium3_tags": [
+        "US6667",
+        "US6565",
+        "US4404",
+        "submitAll",
+        "clearingFred",
+        "regression03_017",
+        "US7197",
+        "frontendNA",
+        "tg262",
+        "2gP",
+        "DE2129",
+        "directFred",
+        "custodyFred",
+        "regression02_038",
+        "regression02_039"
+      ],
+      "account_types": [
+        "DIRECT",
+        "FICA",
+        "CUSTODY",
+        "CLEARING"
+      ],
+      "fund_types": [
+        "VNAV"
+      ],
+      "test_types": [
+        "Redemption",
+        "Exchange"
+      ],
+      "example_scenarios": [
+        "Rules from 2 compliance groups are validated and shown correctly",
+        "Validate a VNAV Full Redemption Trade Ticket - Direct - Draft",
+        "Validate a VNAV Full Redemption Exchange Trade Ticket - Clearing - Approved",
+        "Validate a VNAV Full Redemption Trade Ticket - Custody - Approved",
+        "Validate a VNAV Full Redemption Exchange Trade Ticket - Custody - Approved"
+      ]
+    },
+    {
+      "key": "ST-868",
+      "epic_key": "EP-851",
+      "title": "Migrate Trade Ticket Validation - Part 3",
+      "points": 2,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/inactiveFundWarning/inactive_fund_warning.feature",
+        "frontEnd/tradeTicket2gP/navTypeSetting/nav_type_setting.feature",
+        "frontEnd/tradeTicket2gP/disabledFunds/disabled_funds.feature",
+        "frontEnd/tradeTicket2gP/compliance/max_%_of_portfolio_in_any_product.feature"
+      ],
+      "selenium3_tags": [
+        "US8363",
+        "regression01_002",
+        "regression04_048",
+        "regression03_022",
+        "US13897",
+        "US16558",
+        "US7093",
+        "regression04_028",
+        "complianceMaxPercentPortfolioAnyProduct",
+        "complianceRuleSmoke",
+        "editTransaction",
+        "frontendNA",
+        "US6009",
+        "frontend",
+        "ttCompliance"
+      ],
+      "account_types": [
+        "CLEARING"
+      ],
+      "fund_types": [
+        "VNAV",
+        "SNAV"
+      ],
+      "test_types": [
+        "Purchase"
+      ],
+      "example_scenarios": [
+        "Validate Trade Ticket Display: 1 Violations - Max % Portfolio",
+        "Validate Trade Ticket Display: 1 Rule Violations, 2 Product Violations, Total Eod is not in violation, Total Pending is in violation - Max % Portfolio",
+        "Validate the creation of a User purchase from the Trade Ledger with an Inactive Fund Warning",
+        "Validate NAV type is set to SNAV on creation via TXport for a Stable NAV fund",
+        "Validate NAV type is set to VNAV on creation via TXport for a Variable NAV fund"
+      ]
+    },
+    {
+      "key": "ST-869",
+      "epic_key": "EP-851",
+      "title": "Migrate Trade Ticket Validation - Part 4",
+      "points": 2,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/disabledFunds/disabled_funds.feature"
+      ],
+      "selenium3_tags": [
+        "regression04_028",
+        "US8363",
+        "frontend",
+        "2gP",
+        "tradeTicket"
+      ],
+      "account_types": [
+        "DIRECT",
+        "CUSTODY",
+        "CLEARING"
+      ],
+      "fund_types": [],
+      "test_types": [
+        "Redemption",
+        "Exchange",
+        "Purchase"
+      ],
+      "example_scenarios": [
+        "Validate redemption for a Clearing Account can be done on a fund which is not purchase enabled",
+        "Validate a full redemption exchange into for a Clearing Account cannot be done on a fund which is not purchase enabled",
+        "Validate purchase for a Custody Account cannot be done on a fund which is not purchase enabled",
+        "Validate redemption for a Custody Account can be done on a fund which is not purchase enabled",
+        "Validate a full redemption exchange into for a Custody Account cannot be done on a fund which is not purchase enabled"
+      ]
+    },
+    {
+      "key": "ST-870",
+      "epic_key": "EP-851",
+      "title": "Migrate Trade Ticket Validation - Part 5",
+      "points": 2,
+      "scenario_count": 8,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/approveTicket/early_account_type_approve_ticket.feature",
+        "frontEnd/tradeTicket2gP/txPortValidation/tx_port_validation.feature"
+      ],
+      "selenium3_tags": [
+        "approveTicket",
+        "approveTicketEarlyCutoff",
+        "regression01_058",
+        "US17973",
+        "DE2742",
+        "frontend",
+        "regression04_005",
+        "2gP",
+        "tradeTicket",
+        "US17846"
+      ],
+      "account_types": [
+        "DIRECT",
+        "CUSTODY",
+        "CLEARING"
+      ],
+      "fund_types": [],
+      "test_types": [
+        "Redemption",
+        "Purchase"
+      ],
+      "example_scenarios": [
+        "Validate Early Cutoff Display - Trade Ticket, TXPort - Redemption - Direct (0 Early)",
+        "Validate Early Cutoff Display - Trade Ticket, TXPort - Purchase - Direct (15 Early)",
+        "Validate Early Cutoff Display - Trade Ticket, TXPort - Redemption - Custody (0 Early)",
+        "Validate Early Cutoff Display - Trade Ticket, TXPort - Purchase - Custody (30 Early)",
+        "Validate Early Cutoff Display - Trade Ticket, TXPort - Redemption - Clearing (45 Early)"
+      ]
+    },
+    {
+      "key": "ST-871",
+      "epic_key": "EP-851",
+      "title": "Migrate Trade Ticket Submission - Part 1",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/submitAll/fica_submit_all.feature",
+        "frontEnd/tradeTicket2gP/fullRedemption/clearing_vnav_fullRedemption.feature",
+        "frontEnd/tradeTicket2gP/fullRedemption/direct_vnav_fullRedemption.feature",
+        "frontEnd/tradeTicket2gP/tradeTicketValidation/compliance_rule_trade_ticket_validation.feature",
+        "frontEnd/tradeTicket2gP/fullRedemption/custody_vnav_fullRedemption.feature"
+      ],
+      "selenium3_tags": [
+        "US4404",
+        "submitAll",
+        "clearingFred",
+        "US3939",
+        "regression03_017",
+        "US7197",
+        "frontendNA",
+        "2gP",
+        "DE2129",
+        "directFred",
+        "custodyFred",
+        "regression02_038",
+        "frontend005",
+        "regression02_039",
+        "frontend"
+      ],
+      "account_types": [
+        "DIRECT",
+        "CUSTODY",
+        "CLEARING"
+      ],
+      "fund_types": [
+        "VNAV"
+      ],
+      "test_types": [
+        "Redemption"
+      ],
+      "example_scenarios": [
+        "Verify Approved Ticket - No Violation. Submitted - YES violation",
+        "Direct User is unable to submit a ticket for a Full Redemption when there is already an approved Full Redemption",
+        "Clearing Dual Auth Users are unable to submit a ticket for a Full Redemption when there is already an approved Full Redemption",
+        "Custody User is unable to submit a ticket for a Full Redemption when there is already an approved Full Redemption",
+        "I am not able to submit or approve a ticket for an account that is \"No Approval\" and my rights are: \"View\""
+      ]
+    },
+    {
+      "key": "ST-872",
+      "epic_key": "EP-851",
+      "title": "Migrate Trade Ticket Submission - Part 2",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/submitAll/fica_submit_all.feature",
+        "frontEnd/tradeTicket2gP/submitAll/direct_submit_all.feature"
+      ],
+      "selenium3_tags": [
+        "submitAll",
+        "regression01_043",
+        "US3939",
+        "US4458",
+        "frontend005",
+        "regression02_050",
+        "frontend",
+        "2gP",
+        "tradeTicket"
+      ],
+      "account_types": [],
+      "fund_types": [
+        "VNAV",
+        "SNAV",
+        "MMF"
+      ],
+      "test_types": [
+        "Redemption",
+        "Purchase"
+      ],
+      "example_scenarios": [
+        "I am able to submit a ticket for an account that is \"Dual Auth\" and my rights are: \"Trade\"",
+        "User submits deposit within 1 hour of cutoff",
+        "User submits withdrawal within 1 hour of cutoff",
+        "User with view and trade rights, account is Dual Auth With Purchases, can submit Deposit ticket",
+        "User with view, trade, and approve rights, account is Dual Auth With Purchases, can submit Deposit ticket"
+      ]
+    },
+    {
+      "key": "ST-873",
+      "epic_key": "EP-851",
+      "title": "Migrate Trade Ticket Submission - Part 3",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/submitAll/clearing_submit_all.feature",
+        "frontEnd/tradeTicket2gP/submitAll/custody_submit.feature",
+        "frontEnd/tradeTicket2gP/submitAll/direct_submit_all.feature"
+      ],
+      "selenium3_tags": [
+        "submitAll",
+        "US3333",
+        "US4458",
+        "frontend019",
+        "regression02_050",
+        "custody",
+        "submit",
+        "regression02_026",
+        "frontend",
+        "US1409",
+        "2gP",
+        "tradeTicket"
+      ],
+      "account_types": [
+        "CUSTODY"
+      ],
+      "fund_types": [
+        "VNAV",
+        "MMF"
+      ],
+      "test_types": [
+        "Redemption",
+        "Exchange",
+        "Purchase"
+      ],
+      "example_scenarios": [
+        "After submittable of an VNAV MMF trade an \"Ticket Requires Approval\" email is sent - Full Redemption",
+        "User with view and trade rights, account is Approval With Purchases, can submit purchase ticket",
+        "User with view and trade rights, account is Approval With Purchases, can only submit combo ticket",
+        "The user with \"Approve\" rights is able to submit a ticket with VNAV (Account: Dual Authorization)",
+        "The user with \"Trade\" rights is able to submit a ticket with VNAV (Account: Dual Authorization) - Account Matrix Source"
+      ]
+    },
+    {
+      "key": "ST-874",
+      "epic_key": "EP-851",
+      "title": "Migrate Trade Ticket Submission - Part 4",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/editTransaction/fica_frontend_edit_transaction.feature",
+        "frontEnd/tradeTicket2gP/compliance/max_tx_amount.feature",
+        "frontEnd/tradeTicket2gP/submitAll/clearing_submit_all.feature"
+      ],
+      "selenium3_tags": [
+        "submitAll",
+        "ttCompliance",
+        "US5077",
+        "US3944",
+        "regression02_003",
+        "frontend019",
+        "US5078",
+        "submit",
+        "editTransaction",
+        "regression02_026",
+        "frontend017",
+        "regression02_024",
+        "frontendNA",
+        "US5119",
+        "frontend"
+      ],
+      "account_types": [],
+      "fund_types": [
+        "VNAV",
+        "SNAV",
+        "MMF"
+      ],
+      "test_types": [
+        "Redemption",
+        "Purchase"
+      ],
+      "example_scenarios": [
+        "I am not able to submit another users (drum06, Approve 2 accounts) draft ticket if I don't have sufficient rights (drum07, Approve only on 1 account)",
+        "I am not able to submit another users (drum10, Approve) draft ticket if I don't have sufficient rights (drum03, View)",
+        "The user with \"Trade\" rights is able to submit a ticket with VNAV (Account: Dual Authorization or Approval) - Account Matrix Source",
+        "The user with \"Trade\" rights is able to submit a ticket with VNAV (Account: Dual Authorization or Approval) - Account MO Source",
+        "After submittable of an VNAV MMF trade an \"Ticket Requires Approval\" email is sent - Full Redemption"
+      ]
+    },
+    {
+      "key": "ST-875",
+      "epic_key": "EP-851",
+      "title": "Migrate Trade Ticket Submission - Part 5",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/compliance/max_notional_currency.feature",
+        "frontEnd/tradeTicket2gP/compliance/max_tx_amount.feature",
+        "frontEnd/tradeTicket2gP/compliance/max_spread_to_mnav.feature"
+      ],
+      "selenium3_tags": [
+        "regression04_027",
+        "US5077",
+        "US6215",
+        "regression02_003",
+        "US5078",
+        "US6216",
+        "US5119",
+        "frontendNA",
+        "US7198",
+        "ttCompliance",
+        "tradeTicket",
+        "2gP"
+      ],
+      "account_types": [],
+      "fund_types": [
+        "VNAV",
+        "SNAV"
+      ],
+      "test_types": [
+        "Redemption",
+        "Purchase"
+      ],
+      "example_scenarios": [
+        "SUBMIT/APPROVE Ticket: 2 Violations - Max Tx Amount USD - SNAV and VNAV Redemptions - Rule is set to: Block",
+        "SUBMIT/APPROVE Ticket: 2 Violations - Max Tx Amount USD - SNAV and VNAV purchases - Rule is set to: Block",
+        "SUBMIT/APPROVE Ticket: 1 Violation - Max Notional Currency - SNAV Purchase - Rule is set to: Override",
+        "SUBMIT/APPROVE Ticket: 1 Violation - Max Notional Currency - SNAV redemption - Rule is set to: Override",
+        "SUBMIT/APPROVE Ticket: 1 Violation - Max Notional Currency - SNAV Redemption - Rule is set to: Override"
+      ]
+    },
+    {
+      "key": "ST-876",
+      "epic_key": "EP-851",
+      "title": "Migrate Trade Ticket Submission - Part 6",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/compliance/max_amount_fund_parent.feature",
+        "frontEnd/tradeTicket2gP/compliance/max_%_of_portfolio_in_any_product.feature",
+        "frontEnd/tradeTicket2gP/compliance/max_aum_fund.feature"
+      ],
+      "selenium3_tags": [
+        "regression01_002",
+        "US9517",
+        "regression03_045",
+        "US7562",
+        "complianceMaxFundParent",
+        "US7567",
+        "regression02_003",
+        "US13897",
+        "US16558",
+        "US9075",
+        "complianceMaxPercentPortfolioAnyProduct",
+        "complianceRuleSmoke",
+        "frontendNA",
+        "ttCompliance",
+        "tradeTicket"
+      ],
+      "account_types": [],
+      "fund_types": [
+        "VNAV",
+        "SNAV"
+      ],
+      "test_types": [
+        "Redemption",
+        "Purchase"
+      ],
+      "example_scenarios": [
+        "Submit Ticket with notify rule violations can be correctly overridden",
+        "SUBMIT/APPROVE Ticket: 1 Violation - Max % AUM Fund - SNAV Purchase - Rule is set to: Override",
+        "SUBMIT/APPROVE Ticket: 1 Violation - Max % AUM Fund - SNAV partial redemption - Rule is set to: Override",
+        "SUBMIT/APPROVE Ticket: 1 Violations - Max % AUM Fund - VNAV purchase - Rule is set to: Block",
+        "SUBMIT/APPROVE Ticket: 1 Violations - Max % AUM Fund - SNAV purchase - Rule is set to: Block"
+      ]
+    },
+    {
+      "key": "ST-877",
+      "epic_key": "EP-851",
+      "title": "Migrate Trade Ticket Submission - Part 7",
+      "points": 5,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/compliance/max_amount_fund_parent.feature",
+        "frontEnd/tradeTicket2gP/compliance/min_7_day_liquidity.feature"
+      ],
+      "selenium3_tags": [
+        "US9517",
+        "regression03_045",
+        "complianceMaxFundParent",
+        "regression02_054",
+        "US9075",
+        "US4658",
+        "frontendNA",
+        "US4659",
+        "ttCompliance",
+        "tradeTicket",
+        "2gP"
+      ],
+      "account_types": [],
+      "fund_types": [
+        "VNAV",
+        "SNAV"
+      ],
+      "test_types": [
+        "Redemption",
+        "Purchase"
+      ],
+      "example_scenarios": [
+        "No Pending Tickets to start, No violation on submitted ticket. User approves, still no violation",
+        "Pending Ticket to start, no violation on submitted ticket. User approves, violation on pending ticket",
+        "No Pending Tickets to start, No violation on submitted ticket. User approves, still no violation",
+        "Pending Ticket to start, no violation on submitted ticket. User approves, No Violation",
+        "Pending Ticket to start, violation on submitted ticket. User approves, No Violation"
+      ]
+    },
+    {
+      "key": "ST-878",
+      "epic_key": "EP-851",
+      "title": "Migrate Trade Ticket Submission - Part 8",
+      "points": 5,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/approveTicket/custody_approve.feature",
+        "frontEnd/tradeTicket2gP/cutoffTesting/custody_vnav.feature",
+        "frontEnd/tradeTicket2gP/compliance/min_7_day_liquidity.feature"
+      ],
+      "selenium3_tags": [
+        "regression02_054",
+        "US4658",
+        "US4005",
+        "frontEndCutoffTesting",
+        "US3333",
+        "submit",
+        "regression02_024",
+        "frontend017",
+        "frontendNA",
+        "txPort",
+        "2gP",
+        "approveTicket",
+        "US4405",
+        "frontend",
+        "ttCompliance"
+      ],
+      "account_types": [
+        "CUSTODY"
+      ],
+      "fund_types": [
+        "VNAV",
+        "SNAV",
+        "MMF"
+      ],
+      "test_types": [
+        "Redemption",
+        "Purchase"
+      ],
+      "example_scenarios": [
+        "SUBMIT Ticket: 2 Violations - Min 7d Liq Compliance Violations - SNAV and VNAV Redemptions - Rule is set to: Block",
+        "SUBMIT Ticket: 2 Violations - Min 7d Liq Compliance Violations - SNAV and VNAV Purchase - 3 violations (2 blocked, 1 override)",
+        "A user is unable to submit a purchase for a VNAV fund that is closed and is configured to EST time zone. - Custody - USBank Trade Desk",
+        "A user is unable to submit a purchase for a VNAV fund that is closed and is configured to MST time zone. - Custody - USBank Electronic",
+        "A user with approve rights and no trade rights is able to approve a submitted ticket with one approved and one submitted transaction when the account is set to Dual Authorization AND Approval (Purchases Only - CHECKED)"
+      ]
+    },
+    {
+      "key": "ST-879",
+      "epic_key": "EP-851",
+      "title": "Migrate Trade Ticket Submission - Part 9",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/approveTicket/fica_approve_ticket.feature",
+        "frontEnd/tradeTicket2gP/approveTicket/direct_approve_ticket.feature"
+      ],
+      "selenium3_tags": [
+        "US3935",
+        "regression01_037",
+        "approveTicket",
+        "US4405",
+        "FICA",
+        "US6754",
+        "frontendNA",
+        "DE1523",
+        "frontend",
+        "US4005",
+        "2gP",
+        "tradeTicket",
+        "frontend018",
+        "regression02_037"
+      ],
+      "account_types": [
+        "FICA"
+      ],
+      "fund_types": [
+        "VNAV",
+        "MMF"
+      ],
+      "test_types": [
+        "Redemption",
+        "Purchase"
+      ],
+      "example_scenarios": [
+        "The user with \"Approve\" rights is able to submit a submitted ticket with VNAV (Account: Approval)",
+        "After submittable of an VNAV MMF trade a \"Ticket Approval\" email is sent - Full Redemption",
+        "Prod issue - Submitted transaction has more shares than the channel",
+        "User with approve rights but no trade rights can approve submitted ticket, cannot edit tx or wire, can delete tx (no approval)",
+        "User with view and approve rights, account is Approval With Purchases, can approve submitted purchase ticket"
+      ]
+    },
+    {
+      "key": "ST-880",
+      "epic_key": "EP-851",
+      "title": "Migrate Trade Ticket Submission - Part 10",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/approveTicket/clearing_approve_ticket.feature",
+        "frontEnd/tradeTicket2gP/approveTicket/fica_approve_ticket.feature"
+      ],
+      "selenium3_tags": [
+        "US3935",
+        "regression01_037",
+        "approveTicket",
+        "FICA",
+        "regression02_024",
+        "US6754",
+        "frontend017",
+        "DE1523",
+        "frontend",
+        "US1409",
+        "2gP",
+        "tradeTicket",
+        "frontend018"
+      ],
+      "account_types": [
+        "FICA"
+      ],
+      "fund_types": [
+        "VNAV",
+        "MMF"
+      ],
+      "test_types": [
+        "Redemption",
+        "Purchase"
+      ],
+      "example_scenarios": [
+        "I am not able to approve a submitted ticket for an account that is \"Approval\" and my rights are: \"Trade\"",
+        "User with approve rights but no trade rights can approve submitted ticket, cannot edit tx or wire, can delete tx (approval)",
+        "User with view and approve rights, account is Dual Auth With Purchases, can approve submitted deposit ticket",
+        "A user with approve rights and no trade rights is able to approve a submitted ticket when the account is set to Dual Authorization AND Approval",
+        "A user with trade rights and no approve rights is NOT able to approve a submitted ticket when the account is set to Dual Authorization AND Approval"
+      ]
+    },
+    {
+      "key": "ST-881",
+      "epic_key": "EP-851",
+      "title": "Migrate Trade Ticket Submission - Part 11",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/approveTicket/clearing_approve_ticket.feature"
+      ],
+      "selenium3_tags": [
+        "approveTicket",
+        "regression02_024",
+        "frontend017",
+        "frontend",
+        "US1409",
+        "2gP",
+        "tradeTicket"
+      ],
+      "account_types": [],
+      "fund_types": [],
+      "test_types": [
+        "Purchase"
+      ],
+      "example_scenarios": [
+        "User with approve rights but no trade rights can submit draft ticket, cannot edit tx or wire, can delete tx (dual auth)",
+        "User with approve rights but no trade rights can approve submitted ticket, cannot edit tx or wire, can delete tx (dual auth)",
+        "User with view and approve rights, account is Dual Auth or Approval With Purchases, can approve submitted purchase ticket",
+        "Submitted ticket, approve the tx, approve ticket button should display",
+        "Draft ticket/tx approver displays in submitter/approver one fields in transaction table - no approval"
+      ]
+    },
+    {
+      "key": "ST-882",
+      "epic_key": "EP-851",
+      "title": "Migrate Trade Ticket Submission - Part 12",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/approveTicket/clearing_approve_ticket.feature"
+      ],
+      "selenium3_tags": [
+        "approveTicket",
+        "regression02_024",
+        "frontend017",
+        "frontend",
+        "US1409",
+        "2gP",
+        "tradeTicket"
+      ],
+      "account_types": [],
+      "fund_types": [],
+      "test_types": [],
+      "example_scenarios": [
+        "user with approve rights edits expired draft (account with approval required) and approver/submitter field are correct",
+        "user with approve rights approves submitted draft (account with approval required) and approver/submitter field are correct",
+        "user with approve rights approves submitted draft (account with approval required) and approver/submitter field are correct",
+        "user with approve rights approves submitted draft (account with approval required) and approver/submitter field are correct",
+        "user with approve rights approves submitted draft (account with approval required) and approver/submitter field are correct"
+      ]
+    },
+    {
+      "key": "ST-883",
+      "epic_key": "EP-851",
+      "title": "Migrate Trade Ticket Submission - Part 13",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/approveTicket/clearing_approve_ticket.feature"
+      ],
+      "selenium3_tags": [
+        "approveTicket",
+        "regression02_024",
+        "frontend017",
+        "frontend",
+        "US1409",
+        "2gP",
+        "tradeTicket"
+      ],
+      "account_types": [],
+      "fund_types": [],
+      "test_types": [],
+      "example_scenarios": [
+        "user with approve rights edits expired tx on submitted ticket (dual auth account) and approver/submitter field are correct",
+        "user with approve rights edits expired(approved) tx on submitted ticket (dual auth account) and approver/submitter field are correct",
+        "user with approve rights approves his own draft ticket (dual auth OR approval account) and approver/submitter field are correct",
+        "user with approve rights approves his own draft ticket (dual auth OR approval account) and approver/submitter field are correct",
+        "user with trade rights submits his own draft ticket (dual auth OR approval account) and approver/submitter field are correct"
+      ]
+    },
+    {
+      "key": "ST-884",
+      "epic_key": "EP-851",
+      "title": "Migrate Trade Ticket Submission - Part 14",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/approveTicket/clearing_approve_ticket.feature"
+      ],
+      "selenium3_tags": [
+        "approveTicket",
+        "regression02_024",
+        "frontend017",
+        "frontend",
+        "US1409",
+        "2gP",
+        "tradeTicket"
+      ],
+      "account_types": [],
+      "fund_types": [],
+      "test_types": [],
+      "example_scenarios": [
+        "user1(trade rights) edits ticket. (dual auth OR approval account) and approver/submitter field are correct",
+        "user1(trade rights) edits ticket. (dual auth OR approval account) and approver/submitter field are correct",
+        "user1(trade rights) edits ticket. (dual auth OR approval account) and approver/submitter field are correct",
+        "user1(trade rights) edits ticket. (dual auth OR approval account) and approver/submitter field are correct",
+        "user1(approve) submits his own draft. (dual auth AND approval account) and approver/submitter field are correct"
+      ]
+    },
+    {
+      "key": "ST-885",
+      "epic_key": "EP-851",
+      "title": "Migrate Trade Ticket Submission - Part 15",
+      "points": 1,
+      "scenario_count": 3,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/approveTicket/clearing_approve_ticket.feature",
+        "frontEnd/tradeTicket2gP/approveTicket/direct_approve_ticket_dst.feature"
+      ],
+      "selenium3_tags": [
+        "approveTicket",
+        "US6574",
+        "regression02_024",
+        "US6754",
+        "frontend017",
+        "frontendNA",
+        "regression03_024",
+        "frontend",
+        "US1409",
+        "2gP",
+        "tradeTicket"
+      ],
+      "account_types": [
+        "FICA"
+      ],
+      "fund_types": [
+        "MMF"
+      ],
+      "test_types": [],
+      "example_scenarios": [
+        "user1 (trade rights) submits tx on account with approval required. user2 edits tx. submitter/approver fields are correct.",
+        "user1 (trade rights) submits ticket with fica transaction (no approval) and an mmf transaction(approval required)",
+        "Prod issue - Submitted transaction has more shares than the channel"
+      ]
+    },
+    {
+      "key": "ST-886",
+      "epic_key": "EP-851",
+      "title": "Migrate Trade Compliance Checking",
+      "points": 3,
+      "scenario_count": 6,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/compliance/general_trade_ticket_compliance.feature",
+        "frontEnd/tradeTicket2gP/tradeTicketValidation/compliance_rule_trade_ticket_validation.feature",
+        "frontEnd/tradeTicket2gP/compliance/max_spread_to_mnav.feature"
+      ],
+      "selenium3_tags": [
+        "ttCompliance",
+        "regression04_027",
+        "US5077",
+        "tp",
+        "regression03_017",
+        "US14430",
+        "regression02_054",
+        "US6216",
+        "US4658",
+        "US7197",
+        "complianceRuleSmoke",
+        "frontendNA",
+        "US4659",
+        "frontend",
+        "US6215"
+      ],
+      "account_types": [],
+      "fund_types": [],
+      "test_types": [
+        "Redemption"
+      ],
+      "example_scenarios": [
+        "Two trades will cause violation, but not one trade",
+        "Redemption. No violation if today. Violation EOD if tomorrow.",
+        "Redemptions Show compliance rules for Spread to MNAV",
+        "Multiple compliance rule violation order of display",
+        "Check Ticket Compliance returns 404 on non existent ticket"
+      ]
+    },
+    {
+      "key": "ST-887",
+      "epic_key": "EP-851",
+      "title": "Migrate Full Redemption Processing - Part 1",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/fullRedemption/direct_vnav_fullRedemption.feature"
+      ],
+      "selenium3_tags": [
+        "DE2129",
+        "directFred",
+        "US4404",
+        "regression02_038",
+        "vnavFred",
+        "frontendNA",
+        "frontend",
+        "2gP"
+      ],
+      "account_types": [
+        "DIRECT"
+      ],
+      "fund_types": [
+        "VNAV"
+      ],
+      "test_types": [
+        "Redemption",
+        "Purchase"
+      ],
+      "example_scenarios": [
+        "Single partial redemption - amount below the full redemption threshold.",
+        "Single full redemption (explicit) - proactively checks full redemption checkbox.",
+        "Single full redemption (forced) - checks full redemption checkbox.",
+        "Double redemption (partial/partial) - amount below the full redemption threshold.",
+        "Double redemption (partial/full), entered in chronological order - proactively checks full redemption checkbox"
+      ]
+    },
+    {
+      "key": "ST-888",
+      "epic_key": "EP-851",
+      "title": "Migrate Full Redemption Processing - Part 2",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/fullRedemption/clearing_vnav_fullRedemption.feature",
+        "frontEnd/tradeTicket2gP/fullRedemption/direct_vnav_fullRedemption.feature"
+      ],
+      "selenium3_tags": [
+        "DE2129",
+        "directFred",
+        "US4404",
+        "regression02_038",
+        "clearingFred",
+        "vnavFred",
+        "regression02_039",
+        "frontendNA",
+        "frontend",
+        "2gP"
+      ],
+      "account_types": [
+        "DIRECT",
+        "CLEARING"
+      ],
+      "fund_types": [
+        "VNAV"
+      ],
+      "test_types": [
+        "Redemption",
+        "Exchange"
+      ],
+      "example_scenarios": [
+        "Direct User is unable to modify a Partial Redemption to a Full Redemption when there is already a Full Redemption Draft in the Ticket",
+        "Single partial redemption - amount below the full redemption threshold.",
+        "Single full redemption (explicit) - proactively checks full redemption checkbox.",
+        "Single full redemption (forced) - checks full redemption checkbox.",
+        "Double redemption (partial/partial) - amount below the full redemption threshold."
+      ]
+    },
+    {
+      "key": "ST-889",
+      "epic_key": "EP-851",
+      "title": "Migrate Full Redemption Processing - Part 3",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/fullRedemption/clearing_vnav_fullRedemption.feature",
+        "frontEnd/tradeTicket2gP/fullRedemption/custody_vnav_fullRedemption.feature"
+      ],
+      "selenium3_tags": [
+        "custodyFred",
+        "US4404",
+        "clearingFred",
+        "regression04_058",
+        "vnavFred",
+        "regression02_039",
+        "frontendNA",
+        "frontend",
+        "2gP"
+      ],
+      "account_types": [
+        "CUSTODY",
+        "CLEARING"
+      ],
+      "fund_types": [
+        "VNAV"
+      ],
+      "test_types": [
+        "Purchase",
+        "Redemption",
+        "Exchange"
+      ],
+      "example_scenarios": [
+        "Create a VNAV full redemption exchange - Fund Matrix",
+        "User is unable to add two Clearing Full Redemptions to the same Trade Ticket",
+        "Clearing User is unable to modify a Partial Redemption to a Full Redemption when there is already a Full Redemption Draft in the Ticket",
+        "Single partial redemption - amount below the full redemption threshold.",
+        "Single full redemption (explicit) - proactively checks full redemption checkbox."
+      ]
+    },
+    {
+      "key": "ST-890",
+      "epic_key": "EP-851",
+      "title": "Migrate Full Redemption Processing - Part 4",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/editTransaction/clearing_frontend_edit_transaction.feature",
+        "frontEnd/tradeTicket2gP/editTransaction/edit_transaction_change_fund.feature",
+        "frontEnd/tradeTicket2gP/editTransaction/custody_frontend_edit_transaction.feature",
+        "frontEnd/tradeTicket2gP/fullRedemption/clearing_asnav_fullRedemption.feature",
+        "frontEnd/tradeTicket2gP/fullRedemption/custody_vnav_fullRedemption.feature"
+      ],
+      "selenium3_tags": [
+        "US5493",
+        "US6474",
+        "US4404",
+        "regression02_024",
+        "frontend017",
+        "frontendNA",
+        "US1409",
+        "2gP",
+        "custodyFred",
+        "US4753",
+        "regression04_038",
+        "FREXCH",
+        "frontend",
+        "tradeTicket",
+        "regression04_058"
+      ],
+      "account_types": [
+        "CUSTODY",
+        "CLEARING"
+      ],
+      "fund_types": [
+        "VNAV",
+        "SNAV"
+      ],
+      "test_types": [
+        "Redemption",
+        "Exchange",
+        "Purchase"
+      ],
+      "example_scenarios": [
+        "Create VNAV full redemption if accepted purchase exists on channel for same day (acc 2)",
+        "Create a VNAV full redemption exchange - Account Matrix",
+        "Create a VNAV full redemption exchange - Fund Matrix",
+        "User is unable to add two Custody Full Redemptions to the same Trade Ticket",
+        "Custody User is unable to modify a Partial Redemption to a Full Redemption when there is already a Full Redemption in the Ticket"
+      ]
+    },
+    {
+      "key": "ST-891",
+      "epic_key": "EP-851",
+      "title": "Migrate Full Redemption Processing - Part 5",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/exportTicket/MMF_export_ticket.feature",
+        "frontEnd/tradeTicket2gP/approveTransaction/direct_approve_transaction.feature",
+        "frontEnd/tradeTicket2gP/editTransaction/edit_transaction_change_fund.feature"
+      ],
+      "selenium3_tags": [
+        "exportTicket",
+        "approveTicket",
+        "US4677",
+        "regression02_025",
+        "regression04_055",
+        "frontend018",
+        "DE2198",
+        "FREXCH",
+        "DE2045",
+        "frontend",
+        "editTransaction",
+        "tradeTicket",
+        "2gP",
+        "isolated01_001"
+      ],
+      "account_types": [
+        "CUSTODY",
+        "CLEARING"
+      ],
+      "fund_types": [
+        "VNAV",
+        "SNAV"
+      ],
+      "test_types": [
+        "Redemption",
+        "Exchange"
+      ],
+      "example_scenarios": [
+        "Editing a transaction on a draft ticket from an ASNAV full redemption to an SNAV redemption",
+        "Editing a transaction on a draft ticket from a VNAV full redemption to an SNAV redemption",
+        "Editing a transaction on a draft ticket from a VNAV redemption to an ASNAV full redemption",
+        "Editing a transaction on a draft ticket from an ASNAV redemption to a VNAV full redemption",
+        "Full Redemption - Should not be AutoVerified as the Fund Company does not support. Desk: Closed throughout AutoVerifyTradeCycle"
+      ]
+    },
+    {
+      "key": "ST-892",
+      "epic_key": "EP-851",
+      "title": "Migrate Full Redemption Processing - Part 6",
+      "points": 3,
+      "scenario_count": 5,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/transactionPricing/clearing_vnav_transactionPricing.feature",
+        "frontEnd/tradeTicket2gP/transactionPricing/custody_vnav_transactionPricing.feature",
+        "frontEnd/tradeTicket2gP/approveTicket/direct_approve_ticket_auto_verify.feature",
+        "frontEnd/tradeTicket2gP/exportTicket/MMF_export_ticket.feature",
+        "frontEnd/tradeTicket2gP/transactionPricing/direct_vnav_transactionPricing.feature"
+      ],
+      "selenium3_tags": [
+        "regression02_025",
+        "clearingFred",
+        "2gP",
+        "DE1632",
+        "custodyFred",
+        "approveTicket",
+        "groupTogetherDeskTimeMod",
+        "DE2299",
+        "US4491",
+        "FREXCH",
+        "frontend",
+        "isolated01_001",
+        "tradeTicket",
+        "exportTicket",
+        "US4677"
+      ],
+      "account_types": [
+        "DIRECT",
+        "CUSTODY",
+        "CLEARING"
+      ],
+      "fund_types": [
+        "VNAV",
+        "SNAV"
+      ],
+      "test_types": [
+        "Redemption",
+        "Exchange"
+      ],
+      "example_scenarios": [
+        "User exports priced full redemption exchange order where all exchange orders have been fulfilled - ASNAV",
+        "AutoVerify trade order SUCCESS - Variable Nav Fund - VNAV Full Redemption - Trade is during trade desk blackout",
+        "A VNAV Full Redemption once priced displays the transaction price box - Clearing",
+        "A VNAV Full Redemption once priced displays the transaction price box - Custody",
+        "A VNAV Full Redemption once priced displays the transaction price box - Direct"
+      ]
+    },
+    {
+      "key": "ST-893",
+      "epic_key": "EP-851",
+      "title": "Migrate Trade Ticket Approval - Part 1",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/fullRedemption/clearing_asnav_fullRedemption.feature",
+        "frontEnd/tradeTicket2gP/fullRedemption/clearing_vnav_fullRedemption.feature",
+        "frontEnd/tradeTicket2gP/fullRedemption/direct_vnav_fullRedemption.feature",
+        "frontEnd/tradeTicket2gP/fullRedemption/custody_vnav_fullRedemption.feature"
+      ],
+      "selenium3_tags": [
+        "DE2129",
+        "directFred",
+        "US4404",
+        "custodyFred",
+        "regression02_038",
+        "FREXCH",
+        "clearingFred",
+        "regression04_058",
+        "regression04_038",
+        "vnavFred",
+        "regression02_039",
+        "frontendNA",
+        "US6474",
+        "frontend",
+        "2gP"
+      ],
+      "account_types": [
+        "DIRECT",
+        "CUSTODY",
+        "CLEARING"
+      ],
+      "fund_types": [
+        "VNAV",
+        "SNAV"
+      ],
+      "test_types": [
+        "Redemption",
+        "Exchange",
+        "Purchase"
+      ],
+      "example_scenarios": [
+        "Approval fail on ticket due to being unexpectedly over threshold",
+        "Dual Auth Direct users are unable to approve a ticket for a Full Redemption when there is already an approved Full Redemption",
+        "Approval fail on ticket due to being unexpectedly over threshold",
+        "Create purchase if approved VNAV full redemption exists on channel for same day (acc 1)",
+        "Create VNAV full redemption if approved purchase exists on channel for same day (acc 2)"
+      ]
+    },
+    {
+      "key": "ST-894",
+      "epic_key": "EP-851",
+      "title": "Migrate Trade Ticket Approval - Part 2",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/submitAll/demand_deposit_submit.feature",
+        "frontEnd/tradeTicket2gP/compliance/general_trade_ticket_compliance.feature",
+        "frontEnd/tradeTicket2gP/compliance/max_amount_fund_parent.feature",
+        "frontEnd/tradeTicket2gP/submitAll/custody_submit.feature"
+      ],
+      "selenium3_tags": [
+        "regression03_045",
+        "emails",
+        "US14430",
+        "frontend019",
+        "regression02_054",
+        "regression03_056",
+        "US4658",
+        "regression02_026",
+        "submitAll",
+        "complianceMaxFundParent",
+        "US3333",
+        "custody",
+        "frontendNA",
+        "2gP",
+        "US9517"
+      ],
+      "account_types": [
+        "CUSTODY"
+      ],
+      "fund_types": [
+        "VNAV"
+      ],
+      "test_types": [
+        "Redemption",
+        "Purchase"
+      ],
+      "example_scenarios": [
+        "verify Approval Required Email for Demand Deposit",
+        "The user with \"Trade\" rights is able to approve a ticket with VNAV (Account: Approval)",
+        "APPROVE Ticket: 4 Violations (1 each rule) - VNAV Purchase",
+        "APPROVE Ticket: Full Redemption Today - No Error Displayed",
+        "APPROVE Ticket: Full Redemption Testing"
+      ]
+    },
+    {
+      "key": "ST-895",
+      "epic_key": "EP-851",
+      "title": "Migrate Trade Ticket Approval - Part 3",
+      "points": 5,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/autoPayButton/auto_pay_ticket_2gp.feature",
+        "frontEnd/tradeTicket2gP/exportTicket/MMF_export_ticket.feature",
+        "frontEnd/tradeTicket2gP/compliance/max_amount_fund_parent.feature",
+        "frontEnd/tradeTicket2gP/compliance/min_7_day_liquidity.feature"
+      ],
+      "selenium3_tags": [
+        "regression03_045",
+        "regression02_054",
+        "US2565",
+        "US4658",
+        "regression02_025",
+        "complianceMaxFundParent",
+        "regression02_024",
+        "frontend017",
+        "frontendNA",
+        "2gP",
+        "US9517",
+        "FREXCH",
+        "frontend",
+        "ttCompliance",
+        "tradeTicket"
+      ],
+      "account_types": [
+        "FICA",
+        "CUSTODY",
+        "CLEARING"
+      ],
+      "fund_types": [
+        "VNAV",
+        "SNAV",
+        "MMF"
+      ],
+      "test_types": [
+        "Redemption",
+        "Exchange",
+        "Purchase"
+      ],
+      "example_scenarios": [
+        "EOD Violation - Purchase - Approve (BLOCKED) - Override Rule",
+        "APPROVE Ticket: 2 Violations - Min 7d Liq Compliance Violations - SNAV and VNAV Purchases - Rule is set to: Override",
+        "APPROVE Ticket: 2 Violations - Min 7d Liq Compliance Violation for both Purchases (SNAV and VNAV) - Rule is set to: Block",
+        "APPROVE Ticket: 2 Violations - Min 7d Liq Compliance Violations - SNAV and VNAV Redemptions - Rule is set to: Override",
+        "APPROVE Ticket: 2 Violations - Min 7d Liq Compliance Violations - SNAV and VNAV Redemptions - Rule is set to: Block"
+      ]
+    },
+    {
+      "key": "ST-896",
+      "epic_key": "EP-851",
+      "title": "Migrate Trade Ticket Approval - Part 4",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/exportTicket/MMF_export_ticket.feature",
+        "frontEnd/tradeTicket2gP/cutoffTesting/custody_vnav.feature"
+      ],
+      "selenium3_tags": [
+        "regression04_050",
+        "exportTicket",
+        "US4677",
+        "regression02_025",
+        "frontEndCutoffTesting",
+        "US4005",
+        "US4405",
+        "submit",
+        "frontendNA",
+        "FREXCH",
+        "frontend",
+        "txPort",
+        "2gP",
+        "tradeTicket",
+        "frontend018"
+      ],
+      "account_types": [
+        "DIRECT",
+        "CUSTODY",
+        "CLEARING"
+      ],
+      "fund_types": [
+        "VNAV",
+        "SNAV"
+      ],
+      "test_types": [
+        "Redemption",
+        "Exchange",
+        "Purchase"
+      ],
+      "example_scenarios": [
+        "User exports a trade ticket containing VNAV redemption's in different states - Approved, Verified, Fulfilled - Custody & Clearing",
+        "User exports a trade ticket containing VNAV and SNAV redemption's in different states - Approved, Verified, Fulfilled - Direct, Custody & Clearing",
+        "User exports a trade ticket containing VNAV and SNAV purchases in different states - Approved, Verified, Fulfilled - Direct, Custody & Clearing",
+        "User exports a trade ticket containing net positive orders in different states - Approved, Verified, Fulfilled - Custody & Clearing",
+        "User exports a trade ticket containing net negative orders in different states - Approved, Verified, Fulfilled - Clearing"
+      ]
+    },
+    {
+      "key": "ST-897",
+      "epic_key": "EP-851",
+      "title": "Migrate Trade Ticket Approval - Part 5",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/approveTicket/custody_approve.feature",
+        "frontEnd/tradeTicket2gP/approveTicket/ticket_approved_email.feature",
+        "frontEnd/tradeTicket2gP/cutoffTesting/demand_deposit_cutoff_schedule.feature"
+      ],
+      "selenium3_tags": [
+        "resetNzdDemandDepositCutoffs",
+        "DemandDeposit",
+        "approveTicket",
+        "salesRep",
+        "emails",
+        "US1240",
+        "US3333",
+        "regression02_024",
+        "US6754",
+        "regression04_037",
+        "frontendNA",
+        "frontend017",
+        "US9338",
+        "frontend",
+        "techDebt"
+      ],
+      "account_types": [],
+      "fund_types": [
+        "VNAV",
+        "SNAV",
+        "MMF"
+      ],
+      "test_types": [
+        "Redemption",
+        "Purchase"
+      ],
+      "example_scenarios": [
+        "User cannot approve a trade ticket past the demand deposit cutoff",
+        "Sales Rep Ticket-Approved Emails",
+        "Sales Rep Ticket-Requires-Approval Emails",
+        "Whitelabel Ticket-Requires-Approval Emails",
+        "The user with \"Approve\" rights is able to approve a ticket with VNAV (Account: Approval)"
+      ]
+    },
+    {
+      "key": "ST-898",
+      "epic_key": "EP-851",
+      "title": "Migrate Trade Ticket Approval - Part 6",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/approveTicket/custody_approve.feature",
+        "frontEnd/tradeTicket2gP/approveTicket/reval_full_redemption.feature"
+      ],
+      "selenium3_tags": [
+        "approveTicket",
+        "reval",
+        "US3333",
+        "US6680",
+        "integration01_020",
+        "regression02_024",
+        "US6754",
+        "frontend017",
+        "frontend",
+        "2gP",
+        "tradeTicket"
+      ],
+      "account_types": [],
+      "fund_types": [
+        "VNAV",
+        "SNAV",
+        "MMF"
+      ],
+      "test_types": [
+        "Purchase",
+        "Redemption",
+        "Exchange"
+      ],
+      "example_scenarios": [
+        "After approval of an SNAV MMF trade an approval email is received - Redemption - UB International",
+        "After approval of an VNAV MMF trade an approval email is received - Exchange - USBank Electronic",
+        "After approval of an SNAV MMF trade an approval email is received - Exchange - USBank Electronic",
+        "After approval of an VNAV MMF trade an approval email is received - Net Positive - USBank Electronic",
+        "After approval of an VNAV MMF trade an approval email is received - Full Redemption Exchange - JPM Services"
+      ]
+    },
+    {
+      "key": "ST-899",
+      "epic_key": "EP-851",
+      "title": "Migrate Trade Ticket Approval - Part 7",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/approveTicket/demand_deposit_approve_ticket.feature",
+        "frontEnd/tradeTicket2gP/approveTicket/direct_approve_ticket.feature"
+      ],
+      "selenium3_tags": [
+        "submitAll",
+        "US9377",
+        "approveTicket",
+        "emails",
+        "US4405",
+        "regression03_056",
+        "frontendNA",
+        "frontend",
+        "US4005",
+        "2gP",
+        "tradeTicket",
+        "regression02_037"
+      ],
+      "account_types": [
+        "FICA"
+      ],
+      "fund_types": [
+        "VNAV",
+        "SNAV",
+        "MMF"
+      ],
+      "test_types": [
+        "Redemption",
+        "Purchase"
+      ],
+      "example_scenarios": [
+        "verify Approval Required Email for Demand Deposit",
+        "After approval of an VNAV MMF trade an approval email is received - Purchase",
+        "After approval of an VNAV MMF trade an approval email is received - Redemption",
+        "After approval of an SNAV MMF trade an approval email is received - Purchase",
+        "After approval of an SNAV MMF trade an approval email is received - Redemption"
+      ]
+    },
+    {
+      "key": "ST-900",
+      "epic_key": "EP-851",
+      "title": "Migrate Trade Ticket Approval - Part 8",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/approveTicket/fica_approve_ticket.feature",
+        "frontEnd/tradeTicket2gP/approveTicket/direct_approve_ticket.feature"
+      ],
+      "selenium3_tags": [
+        "US3935",
+        "regression01_037",
+        "approveTicket",
+        "US4405",
+        "FICA",
+        "US6754",
+        "frontendNA",
+        "DE1523",
+        "frontend",
+        "US4005",
+        "2gP",
+        "tradeTicket",
+        "frontend018",
+        "regression02_037"
+      ],
+      "account_types": [
+        "FICA"
+      ],
+      "fund_types": [
+        "VNAV",
+        "MMF"
+      ],
+      "test_types": [
+        "Redemption",
+        "Purchase"
+      ],
+      "example_scenarios": [
+        "User with view, trade, and approve rights, account is Approval With Purchases, can approve redemption ticket",
+        "After approval of an VNAV MMF trade an approval email is received - Purchase",
+        "User can't approve ticket if two withdrawals added together > available balance",
+        "User can approve FICA deposit after attempting to approve ticket without selecting the FICA wire acknowledgement check box prior to approving the ticket",
+        "The user has rights to one of the two accounts. But one TX was already approved that they don't have visibility to"
+      ]
+    },
+    {
+      "key": "ST-901",
+      "epic_key": "EP-851",
+      "title": "Migrate Trade Ticket Approval - Part 9",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/approveTicket/clearing_approve_ticket.feature",
+        "frontEnd/tradeTicket2gP/approveTicket/fica_approve_ticket.feature"
+      ],
+      "selenium3_tags": [
+        "US3935",
+        "regression01_037",
+        "approveTicket",
+        "FICA",
+        "regression02_024",
+        "US6754",
+        "frontend017",
+        "DE1523",
+        "frontend",
+        "US1409",
+        "2gP",
+        "tradeTicket",
+        "frontend018"
+      ],
+      "account_types": [
+        "FICA"
+      ],
+      "fund_types": [
+        "VNAV"
+      ],
+      "test_types": [
+        "Purchase"
+      ],
+      "example_scenarios": [
+        "User with approve rights but no trade rights can NOT approve draft ticket, cannot edit tx or wire, can delete tx (approval)",
+        "User with view and trade rights, account is Dual Auth With Purchases, can approve withdrawal ticket",
+        "User with view, trade, and approve rights, account is Dual Auth With Purchases, can approve withdrawal ticket",
+        "User approves deposit within 1 hour of cutoff",
+        "User approves withdrawal within 1 hour of cutoff"
+      ]
+    },
+    {
+      "key": "ST-902",
+      "epic_key": "EP-851",
+      "title": "Migrate Trade Ticket Approval - Part 10",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/approveTicket/clearing_approve_ticket.feature"
+      ],
+      "selenium3_tags": [
+        "approveTicket",
+        "regression02_024",
+        "frontend017",
+        "frontend",
+        "US1409",
+        "2gP",
+        "tradeTicket"
+      ],
+      "account_types": [
+        "CLEARING"
+      ],
+      "fund_types": [
+        "VNAV",
+        "SNAV",
+        "MMF"
+      ],
+      "test_types": [
+        "Redemption",
+        "Exchange",
+        "Purchase"
+      ],
+      "example_scenarios": [
+        "A user with \"Approve\" rights is able to approve a ticket with VNAV (Account: No Approval) - Account MO Source",
+        "The user with \"Trade\" rights is able to approve a ticket with VNAV (Account: No Approval) - Account MO Source",
+        "The user with \"Approve\" rights is able to approve a ticket with VNAV (Account: Dual Authorization or Approval) - Account MO Source",
+        "The user is able to approve a ticket. CLEARING - ICD Trade Desk - cutoff, 1 minute ahead",
+        "After approval of an VNAV MMF trade an approval email is received - Purchase - JPM Services"
+      ]
+    },
+    {
+      "key": "ST-903",
+      "epic_key": "EP-851",
+      "title": "Migrate Trade Ticket Approval - Part 11",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/approveTicket/clearing_approve_ticket.feature",
+        "frontEnd/tradeTicket2gP/transactionPricing/clearing_vnav_transactionPricing.feature",
+        "frontEnd/tradeTicket2gP/transactionPricing/custody_vnav_transactionPricing.feature"
+      ],
+      "selenium3_tags": [
+        "custodyFred",
+        "approveTicket",
+        "clearingFred",
+        "regression02_042",
+        "US4491",
+        "vnavFred",
+        "regression02_024",
+        "frontend017",
+        "frontend",
+        "US1409",
+        "2gP",
+        "tradeTicket",
+        "DE1632"
+      ],
+      "account_types": [
+        "CUSTODY",
+        "CLEARING"
+      ],
+      "fund_types": [
+        "VNAV",
+        "SNAV"
+      ],
+      "test_types": [
+        "Redemption",
+        "Purchase"
+      ],
+      "example_scenarios": [
+        "User with view, trade, and approve rights, account is Dual Auth or Approval With Purchases, can approve purchase ticket",
+        "User with view, trade, and approve rights, account is Dual Auth or Approval With Purchases, can approve redemption ticket",
+        "User can approve an AutoVerify eligible ASNAV Full Redemption",
+        "User can approve an AutoVerify eligible ASNAV Full Redemption",
+        "A VNAV priced, approved purchase displays the transaction price box - Clearing, Sales Rep"
+      ]
+    },
+    {
+      "key": "ST-904",
+      "epic_key": "EP-851",
+      "title": "Migrate Trade Ticket Approval - Part 12",
+      "points": 2,
+      "scenario_count": 8,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/tradeRights/approve_only_account_rights_trade_ticket.feature",
+        "frontEnd/tradeTicket2gP/transactionPricing/direct_vnav_transactionPricing.feature"
+      ],
+      "selenium3_tags": [
+        "userRights",
+        "regression02_042",
+        "US3414",
+        "US4491",
+        "regression02_050",
+        "frontendNA",
+        "frontend",
+        "2gP",
+        "tradeTicket"
+      ],
+      "account_types": [
+        "DIRECT",
+        "FICA",
+        "CUSTODY",
+        "CLEARING"
+      ],
+      "fund_types": [
+        "VNAV"
+      ],
+      "test_types": [
+        "Redemption",
+        "Purchase"
+      ],
+      "example_scenarios": [
+        "A VNAV priced, approved purchase displays the transaction price box - Direct, Sales Rep",
+        "A VNAV priced, approved redemption displays the transaction price box - Direct, Sales Rep",
+        "A VNAV priced, approved Full Redemption displays the transaction price box - Direct, Sales Rep",
+        "Verify an approve only user cannot create a purchase for a clearing account that the user only has view and approve rights",
+        "Verify an approve only user cannot create a redemption for a custody account that the user only has view and approve rights"
+      ]
+    },
+    {
+      "key": "ST-905",
+      "epic_key": "EP-851",
+      "title": "Migrate Cutoff Time Management",
+      "points": 2,
+      "scenario_count": 6,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/fullRedemption/clearing_asnav_fullRedemption.feature",
+        "frontEnd/tradeTicket2gP/cutoffTesting/fica_cutoff_testing.feature",
+        "frontEnd/tradeTicket2gP/earlyCutoffVNAV/direct_approve_ticket.feature",
+        "frontEnd/tradeTicket2gP/cutoffTesting/demand_deposit_cutoff_schedule.feature"
+      ],
+      "selenium3_tags": [
+        "FREXCH",
+        "approveTicket",
+        "DemandDeposit",
+        "resetNzdDemandDepositCutoffs",
+        "US4745",
+        "regression04_038",
+        "FICA",
+        "submit",
+        "regression02_024",
+        "US3967",
+        "isolated02_004",
+        "groupTogetherFicaCutoffChange",
+        "US6474",
+        "US9338",
+        "frontend"
+      ],
+      "account_types": [
+        "FICA"
+      ],
+      "fund_types": [
+        "VNAV",
+        "SNAV"
+      ],
+      "test_types": [
+        "Exchange"
+      ],
+      "example_scenarios": [
+        "ASNAV fund within cutoff, is not in Exchange into dropdown",
+        "The User can create a trade ticket with an early cutoff for a VNAV fund - Disabled Strike",
+        "The User can create a trade ticket with an early cutoff for a VNAV fund - Disabled Strike (2 enabled strikes, 2 disabled strikes)",
+        "User initiates deposit right after cutoff and gets error",
+        "User initiates withdrawal right after cutoff and gets error"
+      ]
+    },
+    {
+      "key": "ST-906",
+      "epic_key": "EP-851",
+      "title": "Migrate Purchase Transaction Processing - Part 1",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/inactiveFundWarning/inactive_fund_warning.feature",
+        "frontEnd/tradeTicket2gP/cutoffTesting/clearing_vnav.feature",
+        "frontEnd/tradeTicket2gP/exportTicket/sales_rep_export_ticket.feature",
+        "frontEnd/tradeTicket2gP/orderGrouping/custody_order_grouping.feature"
+      ],
+      "selenium3_tags": [
+        "exportTicket",
+        "salesRep",
+        "frontEndCutoffTesting",
+        "regression03_036",
+        "regression04_048",
+        "US4405",
+        "US7093",
+        "regression02_039",
+        "US4919",
+        "submit",
+        "regression03_023",
+        "frontendNA",
+        "US3302",
+        "frontend",
+        "US4005"
+      ],
+      "account_types": [
+        "CUSTODY",
+        "CLEARING"
+      ],
+      "fund_types": [
+        "SNAV"
+      ],
+      "test_types": [
+        "Purchase"
+      ],
+      "example_scenarios": [
+        "When a user creates a purchase for a fund that has not been active they get a warning",
+        "When a user creates a purchase for a fund that has not been active they get a warning",
+        "Ensure two purchases with Custody UB Domestic go into the same order",
+        "Ensure two purchases with Custody UB Tradedesk go into the same order",
+        "Ensure two purchases with Custody UB International go into the same order"
+      ]
+    },
+    {
+      "key": "ST-907",
+      "epic_key": "EP-851",
+      "title": "Migrate Purchase Transaction Processing - Part 2",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/cutoffTesting/direct_vnav.feature",
+        "frontEnd/tradeTicket2gP/cutoffTesting/custody_vnav.feature"
+      ],
+      "selenium3_tags": [
+        "regression04_050",
+        "US4005",
+        "frontEndCutoffTesting",
+        "US4405",
+        "submit",
+        "frontendNA",
+        "frontend",
+        "txPort",
+        "2gP",
+        "techDebt",
+        "eert"
+      ],
+      "account_types": [
+        "DIRECT",
+        "CUSTODY"
+      ],
+      "fund_types": [
+        "VNAV"
+      ],
+      "test_types": [
+        "Purchase"
+      ],
+      "example_scenarios": [
+        "The user is not able to further a purchase when the cutoff is within early cutoff. Custody - USBank Electronic - cutoff, 29 minutes ahead",
+        "A user is unable to create a purchase for a VNAV fund that is closed and is configured to PST time zone. - Custody - UB International",
+        "A user is unable to create a purchase for a VNAV fund that is closed and is configured to EST time zone. - Custody - USBank Trade Desk",
+        "A user is unable to create a purchase for a VNAV fund that is closed and is configured to MST time zone. - Custody - USBank Electronic",
+        "A user is unable to further a purchase for a VNAV fund configured to PST with an TD exception that has passed. - Custody - UB International"
+      ]
+    },
+    {
+      "key": "ST-908",
+      "epic_key": "EP-851",
+      "title": "Migrate Purchase Transaction Processing - Part 3",
+      "points": 2,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/cutoffTesting/direct_vnav.feature",
+        "frontEnd/tradeTicket2gP/transactionPricing/clearing_vnav_transactionPricing.feature",
+        "frontEnd/tradeTicket2gP/transactionPricing/custody_vnav_transactionPricing.feature",
+        "frontEnd/tradeTicket2gP/tradeRights/sales_rep_account_rights_trade_ticket.feature",
+        "frontEnd/tradeTicket2gP/tradeRights/fica_account_rights_trade_ticket.feature",
+        "frontEnd/tradeTicket2gP/transactionPricing/direct_vnav_transactionPricing.feature"
+      ],
+      "selenium3_tags": [
+        "userRights",
+        "frontend019",
+        "regression02_026",
+        "frontEndCutoffTesting",
+        "eert",
+        "clearingFred",
+        "frontendNA",
+        "regression03_024",
+        "techDebt",
+        "2gP",
+        "DE1632",
+        "custodyFred",
+        "DE2129",
+        "salesRep",
+        "US4069"
+      ],
+      "account_types": [
+        "DIRECT",
+        "CUSTODY",
+        "CLEARING"
+      ],
+      "fund_types": [
+        "VNAV"
+      ],
+      "test_types": [
+        "Purchase"
+      ],
+      "example_scenarios": [
+        "DIRECT - Purchase - No Early Cutoff - No Early Fund Cutoff - Yes Disabled Strikes",
+        "DIRECT - Purchase - Early Cutoff Next Day Strike - No Early Fund Cutoff - No Disabled Strikes - T+1 Strike",
+        "A VNAV priced purchase displays the transaction price box - Clearing",
+        "A VNAV priced, fulfilled purchase displays the transaction price box - Clearing, Sales Rep",
+        "A VNAV priced purchase displays the transaction price box - Custody"
+      ]
+    },
+    {
+      "key": "ST-909",
+      "epic_key": "EP-851",
+      "title": "Migrate AutoVerify Processing",
+      "points": 3,
+      "scenario_count": 11,
+      "selenium3_files": [
+        "frontEnd/tradeTicket2gP/approveTicket/direct_approve_ticket_auto_verify.feature",
+        "frontEnd/tradeTicket2gP/autoPayButton/dj_Case.feature"
+      ],
+      "selenium3_tags": [
+        "approveTicket",
+        "US5344",
+        "groupTogetherDeskTimeMod",
+        "DE2299",
+        "autoVerify",
+        "integration01_018",
+        "US5368",
+        "frontend",
+        "2gP",
+        "tradeTicket",
+        "isolated01_001"
+      ],
+      "account_types": [],
+      "fund_types": [],
+      "test_types": [],
+      "example_scenarios": [
+        "AutoVerify and AutoPay and AutoIntegrations - MT202 Internal using an IBAN",
+        "AutoVerify Trade - Unable to create MT502 - During trade desk blackout - Expect failure email",
+        "AutoVerify Trade - Unable to create MT502 - During trade desk early closure - No failure email",
+        "AutoVerify Trade - Unable to create MT502 - trade desk is open - No failure email",
+        "User will be alerted if an AutoVerify trade is equal to the threshold for the fund - During trade desk blackout"
+      ]
+    },
+    {
+      "key": "ST-910",
+      "epic_key": "EP-852",
+      "title": "Migrate Account Matrix Reports - Part 1",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/accountMatrix/dividend_accrual_report_fund_version.feature"
+      ],
+      "selenium3_tags": [
+        "DE2310",
+        "US6250",
+        "US6448",
+        "reportRunner",
+        "regression03_029",
+        "dividendAccrualReports",
+        "frontendNA",
+        "US12683",
+        "US11752",
+        "DE2985",
+        "frontend",
+        "dividendAccrualLogic",
+        "2gP",
+        "US13115"
+      ],
+      "account_types": [],
+      "fund_types": [
+        "SNAV"
+      ],
+      "test_types": [],
+      "example_scenarios": [
+        "Fund Changed from 1st Trading Day to 1st Calendar Day mid report - One Channel",
+        "Fund Changed from 1st Trading Day to 1st Calendar Day mid report - One Channel",
+        "Fund Changed from 1st Trading Day  with Split Year End Disabled to 1st Calendar Day mid report - One Channel",
+        "Fund Changed from 1st Calendar Day mid report to 1st Trading Day with Split Year End Enabled - One Channel",
+        "Fund Changed from 1st Trading Day With Split Year End Enabled to 1st Calendar Day mid report - One Channel"
+      ]
+    },
+    {
+      "key": "ST-911",
+      "epic_key": "EP-852",
+      "title": "Migrate Account Matrix Reports - Part 2",
+      "points": 2,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/accountMatrix/dividend_accrual_report_fund_version.feature",
+        "frontEnd/accountMatrix/dividend_accrual_report_custody.feature",
+        "frontEnd/accountMatrix/fund_company_report.feature",
+        "frontEnd/accountMatrix/dividend_accrual_report.feature"
+      ],
+      "selenium3_tags": [
+        "DE2310",
+        "TB105",
+        "DE2106",
+        "US11752",
+        "US5467",
+        "DE3300",
+        "TB18",
+        "frontend013",
+        "wip",
+        "US8842",
+        "US8391",
+        "awaitingTB105",
+        "frontendNA",
+        "reportRunner",
+        "ignore"
+      ],
+      "account_types": [
+        "CUSTODY"
+      ],
+      "fund_types": [],
+      "test_types": [],
+      "example_scenarios": [
+        "Validate a Dividend Accrual Report for a Distributing fund with no MIL Rate",
+        "Validate a Dividend Accrual Report for a fund that started as Distributing and changed to Accumulating",
+        "Validate a Dividend Accrual Report for a fund that started as Accumulating and changed to Distributing and back to Accumulating - Portfolio",
+        "Dividend Accrual Reports Respect Custody Calculations & MTD Accrual Logic",
+        "Validate a Fund Company Report for all fund companies"
+      ]
+    },
+    {
+      "key": "ST-912",
+      "epic_key": "EP-852",
+      "title": "Migrate Account Matrix Reports - Part 3",
+      "points": 2,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/accountMatrix/dividend_accrual_report.feature"
+      ],
+      "selenium3_tags": [
+        "DE3300",
+        "reportRunner",
+        "frontend013",
+        "US2793",
+        "DE2106",
+        "regression01_051",
+        "dividendAccrualReports",
+        "US12683",
+        "US5467",
+        "US11752",
+        "DE2985",
+        "frontend",
+        "dividendAccrualLogic",
+        "2gP",
+        "US13115"
+      ],
+      "account_types": [],
+      "fund_types": [],
+      "test_types": [],
+      "example_scenarios": [
+        "Validate a Dividend Accrual Report with all data present with correct daily accrual and roundings",
+        "Validate a Dividend Accrual Report with a gap (0 balance mid month)",
+        "Validate a Dividend Accrual Report when a channel was created mid month",
+        "Validate a Dividend Accrual Report when fund rates are missing for a day",
+        "Validate a Dividend Accrual Report when multiple zero balances are present"
+      ]
+    },
+    {
+      "key": "ST-913",
+      "epic_key": "EP-852",
+      "title": "Migrate Account Matrix Reports - Part 4",
+      "points": 2,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/accountMatrix/dividend_accrual_report.feature"
+      ],
+      "selenium3_tags": [
+        "DE3300",
+        "reportRunner",
+        "frontend013",
+        "US2793",
+        "DE2106",
+        "regression01_051",
+        "dividendAccrualReports",
+        "US12683",
+        "US5467",
+        "US11752",
+        "DE2985",
+        "frontend",
+        "dividendAccrualLogic",
+        "2gP",
+        "US13115"
+      ],
+      "account_types": [
+        "DIRECT",
+        "CUSTODY",
+        "CLEARING"
+      ],
+      "fund_types": [],
+      "test_types": [],
+      "example_scenarios": [
+        "Validate a Dividend Accrual Report when there was no balance all year",
+        "Validate a Dividend Accrual Report when there were only balances in prior year before the period start and the current year after the period end",
+        "Validate a Dividend Accrual Report when there were many balance adjustments",
+        "Validate a Dividend Accrual Report when there were balances to low to display a dividend",
+        "Validate a Dividend Accrual Report when a channel becomes inactive mid month"
+      ]
+    },
+    {
+      "key": "ST-914",
+      "epic_key": "EP-852",
+      "title": "Migrate Account Matrix Reports - Part 5",
+      "points": 2,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/accountMatrix/dividend_accrual_report.feature"
+      ],
+      "selenium3_tags": [
+        "DE3300",
+        "reportRunner",
+        "frontend013",
+        "US2793",
+        "DE2106",
+        "regression01_051",
+        "dividendAccrualReports",
+        "US12683",
+        "US5467",
+        "US11752",
+        "DE2985",
+        "frontend",
+        "dividendAccrualLogic",
+        "2gP",
+        "US13115"
+      ],
+      "account_types": [],
+      "fund_types": [
+        "VNAV"
+      ],
+      "test_types": [],
+      "example_scenarios": [
+        "Validate a Dividend Accrual Report that was created by a user through the app (portfolio)",
+        "Validate a Dividend Accrual Report that was created by a user through the app (account)",
+        "Validate a Dividend Accrual Report when a channel was created mid month",
+        "Validate a Dividend Accrual Report when shares and price have increased & decreased for a VNAV Fund",
+        "A Sales Rep user can view the Dividend Accrual Report for an account"
+      ]
+    },
+    {
+      "key": "ST-915",
+      "epic_key": "EP-852",
+      "title": "Migrate Account Matrix Reports - Part 6",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/accountMatrix/dividend_accrual_report.feature"
+      ],
+      "selenium3_tags": [
+        "DE3300",
+        "reportRunner",
+        "frontend013",
+        "US2793",
+        "DE2106",
+        "regression01_051",
+        "dividendAccrualReports",
+        "US12683",
+        "US5467",
+        "US11752",
+        "DE2985",
+        "frontend",
+        "dividendAccrualLogic",
+        "2gP",
+        "US13115"
+      ],
+      "account_types": [],
+      "fund_types": [],
+      "test_types": [],
+      "example_scenarios": [
+        "Validate Report Requests Page UI displays correct labels and descriptions for account report",
+        "Verify that the view name is shown in the div accrual report correctly",
+        "Div acc reports use multi day mil rate for daily/mtd/ytd estimated dividend/income",
+        "Validate a Dividend Accrual Report with all data present with correct daily accrual and roundings",
+        "Div acc reports use multi day mil rate except for problematic End state"
+      ]
+    },
+    {
+      "key": "ST-916",
+      "epic_key": "EP-852",
+      "title": "Migrate Account Matrix Reports - Part 7",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/accountMatrix/column_manager.feature",
+        "frontEnd/accountMatrix/account_matrix.feature"
+      ],
+      "selenium3_tags": [
+        "regression04_050",
+        "columnManager",
+        "US4196",
+        "US2864",
+        "frontend004",
+        "US4033",
+        "US3830",
+        "US3891",
+        "US3779",
+        "frontend014",
+        "accountMatrix",
+        "regression03_028",
+        "frontend",
+        "ignore",
+        "2gP"
+      ],
+      "account_types": [
+        "DIRECT",
+        "FICA",
+        "CUSTODY",
+        "CLEARING"
+      ],
+      "fund_types": [],
+      "test_types": [],
+      "example_scenarios": [
+        "Validate Account Report overlay displays for Clearing Account when pressing Reports button on the Account Matrix page",
+        "Validate Account Report overlay displays for Direct Account when pressing Reports button on the Account Matrix page and \"No recorded balances error displays\"",
+        "Validate Account Report overlay displays for Custody Account when pressing Reports button on the Account Matrix page",
+        "Account Matrix Portfolio Report warning message Deposit and FICA",
+        "Account Matrix Portfolio Report warning message FICA"
+      ]
+    },
+    {
+      "key": "ST-917",
+      "epic_key": "EP-852",
+      "title": "Migrate Account Matrix Reports - Part 8",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/accountMatrix/column_manager.feature",
+        "frontEnd/accountMatrix/dividend_and_rebate_accrual_report.feature",
+        "frontEnd/accountMatrix/whitelabel_report_requests.feature"
+      ],
+      "selenium3_tags": [
+        "dividendRebateAccrualReports",
+        "whiteLabel",
+        "regression03_030",
+        "US8195",
+        "US3830",
+        "US3950",
+        "US17019",
+        "frontend004",
+        "US4033",
+        "US3779",
+        "reportRunner",
+        "ignore",
+        "2gP",
+        "US10934",
+        "columnManager"
+      ],
+      "account_types": [],
+      "fund_types": [
+        "SNAV"
+      ],
+      "test_types": [],
+      "example_scenarios": [
+        "Reports column is not enabled",
+        "Reports column can be enabled",
+        "Exposure column does not affect the reports icon",
+        "Report Request shows correct white label logo for mizuho",
+        "Report Request shows correct white label logo for mizuho"
+      ]
+    },
+    {
+      "key": "ST-918",
+      "epic_key": "EP-852",
+      "title": "Migrate Account Matrix Reports - Part 9",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/accountMatrix/fund_company_report_sad_path.feature",
+        "frontEnd/accountMatrix/dividend_and_rebate_accrual_report.feature"
+      ],
+      "selenium3_tags": [
+        "US10934",
+        "US17019",
+        "US8386",
+        "regression02_038",
+        "reportRunner",
+        "dividendRebateAccrualReports",
+        "US9522",
+        "US11213",
+        "regression03_027",
+        "US8467",
+        "US8842",
+        "fundCompanyReports",
+        "DE2985",
+        "frontend",
+        "dividendAccrualLogic"
+      ],
+      "account_types": [],
+      "fund_types": [],
+      "test_types": [],
+      "example_scenarios": [
+        "Validate a Dividend and Rebate Accrual Report with all data present with correct daily accrual and rounding data",
+        "Div & Reb acc reports use multi day mil rate for daily/mtd/ytd estimated dividend/income",
+        "Div acc reports use multi day mil rate except for problematic End state",
+        "Div acc reports use multi day mil rate except for problematic Start date state",
+        "Div acc reports use multi day mil rate except for problematic end state"
+      ]
+    },
+    {
+      "key": "ST-919",
+      "epic_key": "EP-852",
+      "title": "Migrate Account Matrix Reports - Part 10",
+      "points": 2,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/accountMatrix/gain_loss_report.feature",
+        "frontEnd/accountMatrix/gain_loss_report_sad_path.feature"
+      ],
+      "selenium3_tags": [
+        "US4666",
+        "regression02_057",
+        "gainLossReportsAccounts",
+        "US5499",
+        "frontendNA",
+        "frontend",
+        "reportRunner",
+        "2gP",
+        "group114"
+      ],
+      "account_types": [
+        "DIRECT",
+        "CUSTODY",
+        "CLEARING"
+      ],
+      "fund_types": [],
+      "test_types": [],
+      "example_scenarios": [
+        "Validate Report Requests Page UI displays correct labels and descriptions",
+        "Validate a Gain-Loss Report with all data present (clearing)",
+        "Validate a Gain-Loss Report when EOD Price of previous day falls on the previous Friday",
+        "Validate the Portfolio-level gain-loss report",
+        "Verify that the filters applied on the accounts are reflected in the report accurately"
+      ]
+    },
+    {
+      "key": "ST-920",
+      "epic_key": "EP-852",
+      "title": "Migrate Account Matrix Reports - Part 11",
+      "points": 1,
+      "scenario_count": 2,
+      "selenium3_files": [
+        "frontEnd/accountMatrix/gain_loss_report_sad_path.feature"
+      ],
+      "selenium3_tags": [
+        "US4666",
+        "regression02_057",
+        "gainLossReportsAccounts",
+        "frontendNA",
+        "frontend",
+        "2gP",
+        "group114"
+      ],
+      "account_types": [],
+      "fund_types": [],
+      "test_types": [],
+      "example_scenarios": [
+        "Verify error message when CCB not present prior to Gain Loss Report End Date (portfolio)",
+        "A Sales Rep user cannot access the Portfolio Reports button"
+      ]
+    },
+    {
+      "key": "ST-921",
+      "epic_key": "EP-852",
+      "title": "Migrate Account Matrix Operations - Part 1",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/accountMatrix/fica_positions_overlay.feature",
+        "frontEnd/accountMatrix/dividend_accrual_report_fund_version.feature",
+        "frontEnd/accountMatrix/account_mo.feature",
+        "frontEnd/accountMatrix/dividend_accrual_report_separate_by_account.feature"
+      ],
+      "selenium3_tags": [
+        "DE2310",
+        "FICA",
+        "frontend014",
+        "US11752",
+        "regression03_028",
+        "frontendNA",
+        "reportRunner",
+        "2gP",
+        "US6250",
+        "US3891",
+        "regression02_022",
+        "US12683",
+        "accountMatrix",
+        "US3983",
+        "frontend"
+      ],
+      "account_types": [
+        "FICA",
+        "CUSTODY"
+      ],
+      "fund_types": [],
+      "test_types": [],
+      "example_scenarios": [
+        "Fund Changed from 1st Calendar Day to 1st Trading Day on the same day - One Channel, One Account",
+        "Fund Changed from 1st Calendar Day to 1st Trading Day on the same day - One Channel, One Account",
+        "Fund Changed from 1st Calendar Day to 1st Trading Day on the same day - One Channel, One Account",
+        "Separate by Account option works correctly - mixed custody and non-custody accounts - account matrix",
+        "Separate by Account option works correctly - mixed custody and non-custody accounts - entity matrix"
+      ]
+    },
+    {
+      "key": "ST-922",
+      "epic_key": "EP-852",
+      "title": "Migrate Account Matrix Operations - Part 2",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/accountMatrix/fica_positions_overlay.feature",
+        "frontEnd/accountMatrix/sub_grids.feature",
+        "frontEnd/accountMatrix/dividend_accrual_report.feature"
+      ],
+      "selenium3_tags": [
+        "FICA",
+        "DE2106",
+        "US11752",
+        "US5467",
+        "US3870",
+        "DE3300",
+        "frontend013",
+        "regression03_051",
+        "nextGenDataValidation",
+        "frontend016",
+        "reportRunner",
+        "2gP",
+        "accountMatrixSubGrids",
+        "regression01_051",
+        "US5402"
+      ],
+      "account_types": [
+        "FICA"
+      ],
+      "fund_types": [],
+      "test_types": [
+        "Redemption",
+        "Purchase"
+      ],
+      "example_scenarios": [
+        "Press FICA Nickname link on Account Matrix, verify FICA account positions page",
+        "Press links for FICA account with no positions, get error message",
+        "Press links for FICA account with no positions, get error message",
+        "Unable to expand Accounts with active channels, but no non-zero balances",
+        "Verify a purchase can be completed from sub-grid accounts"
+      ]
+    },
+    {
+      "key": "ST-923",
+      "epic_key": "EP-852",
+      "title": "Migrate Account Matrix Operations - Part 3",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/accountMatrix/fica_frontEnd_create_tx.feature",
+        "frontEnd/accountMatrix/dividend_accrual_report.feature",
+        "frontEnd/accountMatrix/account_matrix.feature"
+      ],
+      "selenium3_tags": [
+        "US2864",
+        "DE2106",
+        "FICA",
+        "frontend014",
+        "US11752",
+        "US5467",
+        "US3842",
+        "DE3300",
+        "frontend013",
+        "regression03_028",
+        "US3935",
+        "reportRunner",
+        "2gP",
+        "regression01_051",
+        "US2793"
+      ],
+      "account_types": [
+        "FICA"
+      ],
+      "fund_types": [],
+      "test_types": [],
+      "example_scenarios": [
+        "Client has a balance in fund that changes from Accumulating to Distibuting mid month.",
+        "Can't initiate withdrawal if balance is 0",
+        "User initiates deposit and withdrawal, verifies all info on txport",
+        "User tries to withdraw more than they have",
+        "acct matrix handles new currencies correctly"
+      ]
+    },
+    {
+      "key": "ST-924",
+      "epic_key": "EP-852",
+      "title": "Migrate Account Matrix Operations - Part 4",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/accountMatrix/account_matrix_validation.feature",
+        "frontEnd/accountMatrix/transparency_plus.feature"
+      ],
+      "selenium3_tags": [
+        "externalAccounts",
+        "US16991",
+        "US17922",
+        "frontend016",
+        "transparencyPlus",
+        "US17086",
+        "regression02_058",
+        "US3830",
+        "portalTransparencyPlus",
+        "tplus",
+        "accountMatrix",
+        "TG",
+        "frontend",
+        "ignore",
+        "2gP"
+      ],
+      "account_types": [
+        "FICA"
+      ],
+      "fund_types": [],
+      "test_types": [],
+      "example_scenarios": [
+        "Verify User With FICA Only does see the Portfolio Row",
+        "Validate the T Plus Last Access time is getting updated in the database",
+        "Validate clicking the T Plus from multiple locations",
+        "Validate clicking the T Plus Icon",
+        "Validate clicking the T Plus Icon"
+      ]
+    },
+    {
+      "key": "ST-925",
+      "epic_key": "EP-852",
+      "title": "Migrate Account Matrix Operations - Part 5",
+      "points": 2,
+      "scenario_count": 4,
+      "selenium3_files": [
+        "frontEnd/accountMatrix/column_manager_currencies.feature"
+      ],
+      "selenium3_tags": [
+        "groupTogetherCurrencyMods",
+        "admin",
+        "2gP",
+        "columnManagerCurrencies",
+        "US5885",
+        "isolated01_002"
+      ],
+      "account_types": [],
+      "fund_types": [],
+      "test_types": [],
+      "example_scenarios": [
+        "Validate behavior of SHOW ALL CURRENCIES checkbox",
+        "validate 'new' currencies behave correctly per primary designations",
+        "validate 'new' currencies behave correctly per primary designations",
+        "validate 'new' currencies behave correctly per primary designations"
+      ]
+    },
+    {
+      "key": "ST-926",
+      "epic_key": "EP-852",
+      "title": "Migrate Account Matrix Views - Part 1",
+      "points": 2,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/accountMatrix/account_mo.feature",
+        "frontEnd/accountMatrix/filter_manager.feature"
+      ],
+      "selenium3_tags": [
+        "frontend015",
+        "US4033",
+        "US3891",
+        "frontend014",
+        "accountMatrix",
+        "regression03_028",
+        "regression02_022",
+        "frontend",
+        "2gP",
+        "filterManager"
+      ],
+      "account_types": [
+        "DIRECT",
+        "CUSTODY",
+        "CLEARING"
+      ],
+      "fund_types": [],
+      "test_types": [],
+      "example_scenarios": [
+        "Validate pressing Direct Account ID link on Account Matrix displays Account MO",
+        "Validate pressing Direct Nickname link on Account Matrix displays Account MO",
+        "Validate pressing Custody Account ID link on Account Matrix displays Account MO",
+        "Validate pressing Custody Nickname link on Account Matrix displays Account MO",
+        "Validate pressing Clearing Account ID link on Account Matrix displays Account MO"
+      ]
+    },
+    {
+      "key": "ST-927",
+      "epic_key": "EP-852",
+      "title": "Migrate Account Matrix Views - Part 2",
+      "points": 2,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/accountMatrix/sub_grids.feature",
+        "frontEnd/accountMatrix/filter_manager.feature"
+      ],
+      "selenium3_tags": [
+        "frontend015",
+        "frontend016",
+        "US5402",
+        "US4033",
+        "accountMatrixSubGrids",
+        "regression03_051",
+        "US3891",
+        "nextGenDataValidation",
+        "regression02_022",
+        "accountMatrix",
+        "US3870",
+        "US4034",
+        "frontend",
+        "2gP",
+        "filterManager"
+      ],
+      "account_types": [],
+      "fund_types": [],
+      "test_types": [],
+      "example_scenarios": [
+        "Validate removing Entity in Filter Manager displays correct view on Account Matrix page",
+        "Validate removing and adding Accounts in the Filter Manager displays correct view on Account Matrix page",
+        "Validate Filter Manager page displays correctly",
+        "Validate correct amount of rows and Entity, Account ID, and Nicknames display on the Filter Manager",
+        "Validate current view is not changed after removing Account in Filter Manager and pressing the Cancel button"
+      ]
+    },
+    {
+      "key": "ST-928",
+      "epic_key": "EP-852",
+      "title": "Migrate Account Matrix Views - Part 3",
+      "points": 2,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/accountMatrix/sub_grids.feature"
+      ],
+      "selenium3_tags": [
+        "frontend016",
+        "US5402",
+        "regression03_051",
+        "nextGenDataValidation",
+        "accountMatrix",
+        "US3870",
+        "US4034",
+        "frontend",
+        "2gP",
+        "accountMatrixSubGrids"
+      ],
+      "account_types": [
+        "FICA",
+        "CLEARING",
+        "CUSTODY"
+      ],
+      "fund_types": [],
+      "test_types": [
+        "Redemption",
+        "Purchase"
+      ],
+      "example_scenarios": [
+        "Verify sub-grid displays correctly for all Entities opened one at a time with all columns displayed",
+        "Verify sub-grids are not expandable for FICA entities or entities without funds to display",
+        "Verify sub-grid headers display correctly for all Entities opened one at a time",
+        "Verify sub-grid displays correctly for an Account ID with 160 funds",
+        "Verify sub-grid displays correctly for Entity default sort order by Current Balance"
+      ]
+    },
+    {
+      "key": "ST-929",
+      "epic_key": "EP-852",
+      "title": "Migrate Account Matrix Views - Part 4",
+      "points": 2,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/accountMatrix/disabled_funds.feature",
+        "frontEnd/accountMatrix/fica_frontEnd_create_tx.feature",
+        "frontEnd/accountMatrix/account_matrix.feature"
+      ],
+      "selenium3_tags": [
+        "US3935",
+        "frontend015",
+        "US3842",
+        "US2864",
+        "US8316",
+        "FICA",
+        "regression04_018",
+        "regression02_022",
+        "accountMatrix",
+        "frontend014",
+        "regression03_028",
+        "frontend",
+        "2gP"
+      ],
+      "account_types": [
+        "FICA",
+        "CUSTODY"
+      ],
+      "fund_types": [],
+      "test_types": [],
+      "example_scenarios": [
+        "Tradeweb logo only displayed in account matrix and subgrids for tradeweb deposits accounts",
+        "Validate pressing Custody Account ID link on Account Matrix displays Account MO",
+        "User with only view rights, can't initiate deposit",
+        "User with only view rights, can't initiate withdrawal",
+        "Error message displays if negative number"
+      ]
+    },
+    {
+      "key": "ST-930",
+      "epic_key": "EP-852",
+      "title": "Migrate Account Matrix Views - Part 5",
+      "points": 2,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/accountMatrix/column_manager.feature",
+        "frontEnd/accountMatrix/account_matrix.feature"
+      ],
+      "selenium3_tags": [
+        "regression04_050",
+        "columnManager",
+        "US4196",
+        "US2864",
+        "frontend004",
+        "US4033",
+        "US3830",
+        "US3891",
+        "US3779",
+        "frontend014",
+        "accountMatrix",
+        "regression03_028",
+        "frontend",
+        "ignore",
+        "2gP"
+      ],
+      "account_types": [],
+      "fund_types": [],
+      "test_types": [],
+      "example_scenarios": [
+        "Validate additional investment products buttons display correctly",
+        "Tradeweb logo only displayed in account matrix and subgrids for tradeweb deposits accounts",
+        "Demand Deposit view on the Account Matrix",
+        "Validate columns displayed for \"All Accounts\" view",
+        "Validate columns display correctly for \"All Accounts\" when all columns are selected"
+      ]
+    },
+    {
+      "key": "ST-931",
+      "epic_key": "EP-852",
+      "title": "Migrate Account Matrix Views - Part 6",
+      "points": 2,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/accountMatrix/column_manager.feature"
+      ],
+      "selenium3_tags": [
+        "regression04_050",
+        "columnManager",
+        "US4196",
+        "frontend004",
+        "US4033",
+        "US3830",
+        "US3891",
+        "US3779",
+        "frontend",
+        "ignore",
+        "2gP",
+        "US3950"
+      ],
+      "account_types": [],
+      "fund_types": [],
+      "test_types": [],
+      "example_scenarios": [
+        "Validate columns displayed for \"All Accounts\" view with Cur Aud and Cur Gbp added and sorted by Cur Gbp",
+        "Validate columns displayed for \"All Accounts\" view are displayed after pressing Cancel button in Column Manager without changes",
+        "Validate columns displayed for \"All Accounts\" view are displayed after pressing Cancel button in Column Manager with changes",
+        "Validate columns displayed for \"All Accounts\" view with Cur Aud and Cur Gbp added and Exposure removed sort by Nickname and Type",
+        "Validate columns displayed for \"All Accounts\" view sort reverse order by Entity and Account ID"
+      ]
+    },
+    {
+      "key": "ST-932",
+      "epic_key": "EP-852",
+      "title": "Migrate Account Matrix Views - Part 7",
+      "points": 2,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/accountMatrix/column_manager.feature"
+      ],
+      "selenium3_tags": [
+        "regression04_050",
+        "columnManager",
+        "US4196",
+        "frontend004",
+        "US4033",
+        "US3830",
+        "US3891",
+        "US3779",
+        "frontend",
+        "ignore",
+        "2gP",
+        "US3950"
+      ],
+      "account_types": [
+        "FICA"
+      ],
+      "fund_types": [],
+      "test_types": [],
+      "example_scenarios": [
+        "Validate changing columns and saving view displays correctly for \"Changing But Not Saved View\" and then view displays correctly after modifying columns and not saving view",
+        "Validate changing columns to all columns and saving view to \"All Columns Saved\" displays correctly",
+        "Validate Account Matrix Column Manager displays correct labels and descriptions",
+        "Validate columns displayed for \"All Accounts\" view with No FICA Rights",
+        "Validate columns displayed for \"All Accounts\" view  with View FICA Rights"
+      ]
+    },
+    {
+      "key": "ST-933",
+      "epic_key": "EP-852",
+      "title": "Migrate Account Matrix Views - Part 8",
+      "points": 2,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/accountMatrix/view_manager.feature",
+        "frontEnd/accountMatrix/column_manager.feature"
+      ],
+      "selenium3_tags": [
+        "regression04_050",
+        "columnManager",
+        "US4196",
+        "frontend004",
+        "US4033",
+        "US3830",
+        "frontend007",
+        "viewManager",
+        "US3891",
+        "US3779",
+        "US3780",
+        "regression01_049",
+        "frontend",
+        "ignore",
+        "2gP"
+      ],
+      "account_types": [],
+      "fund_types": [],
+      "test_types": [],
+      "example_scenarios": [
+        "Validate columns display correctly for \"All Accounts\" when all columns are selected",
+        "Validate customer column displays correctly for Sales Rep user and is sortable",
+        "Validate preset view error displays when saving with same View Name",
+        "Validate View Name cannot be saved no characters",
+        "Validate a new view saved must have a unique name"
+      ]
+    },
+    {
+      "key": "ST-934",
+      "epic_key": "EP-852",
+      "title": "Migrate Account Matrix Views - Part 9",
+      "points": 2,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/accountMatrix/view_manager.feature"
+      ],
+      "selenium3_tags": [
+        "viewManager",
+        "US3780",
+        "regression01_049",
+        "frontend",
+        "frontend007",
+        "2gP"
+      ],
+      "account_types": [],
+      "fund_types": [],
+      "test_types": [],
+      "example_scenarios": [
+        "Validate changing view name in the View Manager displays correct name on the Account Matrix page",
+        "Validate changing view name in the View Manager to minimum characters",
+        "Validate creating multiple views and deleting the views in the View Manager",
+        "Validate changing view name in the View Manager to maximum characters",
+        "Validate saving view name with special characters"
+      ]
+    },
+    {
+      "key": "ST-935",
+      "epic_key": "EP-852",
+      "title": "Migrate Account Matrix Views - Part 10",
+      "points": 2,
+      "scenario_count": 5,
+      "selenium3_files": [
+        "frontEnd/accountMatrix/view_manager.feature",
+        "frontEnd/accountMatrix/gain_loss_report.feature"
+      ],
+      "selenium3_tags": [
+        "US4666",
+        "viewManager",
+        "regression02_057",
+        "gainLossReportsAccounts",
+        "US3780",
+        "regression01_049",
+        "frontendNA",
+        "US5499",
+        "frontend",
+        "reportRunner",
+        "frontend007",
+        "2gP"
+      ],
+      "account_types": [],
+      "fund_types": [],
+      "test_types": [],
+      "example_scenarios": [
+        "Validate the correct column headers, labels, and text display on the View Manager",
+        "Validate error displays when saving a view in the View Manager with no characters",
+        "Validate error displays when saving a view in the View Manager that is a duplicate name",
+        "Validate error displays when saving a view in the View Manager that is same as All Accounts",
+        "Validate that Dividend with different settlement and price dates followed by transactions are displayed correctly"
+      ]
+    },
+    {
+      "key": "ST-936",
+      "epic_key": "EP-852",
+      "title": "Migrate Account Matrix Filtering",
+      "points": 2,
+      "scenario_count": 8,
+      "selenium3_files": [
+        "frontEnd/accountMatrix/column_manager.feature",
+        "frontEnd/accountMatrix/filter_manager.feature",
+        "frontEnd/accountMatrix/account_matrix.feature"
+      ],
+      "selenium3_tags": [
+        "US2864",
+        "frontend014",
+        "US3830",
+        "US3950",
+        "frontend004",
+        "US4033",
+        "US3779",
+        "regression03_028",
+        "ignore",
+        "2gP",
+        "columnManager",
+        "US4196",
+        "US3891",
+        "regression02_022",
+        "accountMatrix"
+      ],
+      "account_types": [
+        "DIRECT"
+      ],
+      "fund_types": [],
+      "test_types": [],
+      "example_scenarios": [
+        "Validate sorting by Entity in the Filter Manager",
+        "Validate sorting by Account ID in the Filter Manager",
+        "Validate sorting by Nickname in the Filter Manager",
+        "Validate reverse sorting by Entity in the Filter Manager",
+        "Validate reverse sorting by Account ID in the Filter Manager"
+      ]
+    },
+    {
+      "key": "ST-937",
+      "epic_key": "EP-852",
+      "title": "Migrate Entity Matrix Operations - Part 1",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/entityMatrix/dividend_accrual_report_fund_version.feature",
+        "frontEnd/entityMatrix/filter_manager.feature"
+      ],
+      "selenium3_tags": [
+        "US6250",
+        "reportRunner",
+        "entityMatrix",
+        "regression03_053",
+        "US8036",
+        "entityMatrixValidation",
+        "regression03_029",
+        "US5521",
+        "dividendAccrualReports",
+        "frontendNA",
+        "US12683",
+        "US11752",
+        "frontend",
+        "dividendAccrualLogic",
+        "2gP"
+      ],
+      "account_types": [],
+      "fund_types": [],
+      "test_types": [],
+      "example_scenarios": [
+        "Fund Changed from 1st Trading Day to 1st Calendar Day mid report - One Channel",
+        "Fund Changed from 1st Trading Day to 1st Calendar Day mid report - One Channel",
+        "Fund Changed from 1st Trading Day to 1st Calendar Day mid report - One Channel",
+        "Fund Changed from 1st Trading Day to 1st Calendar Day mid report - One Channel",
+        "Fund Changed from 1st Trading Day to 1st Calendar Day mid report - One Channel"
+      ]
+    },
+    {
+      "key": "ST-938",
+      "epic_key": "EP-852",
+      "title": "Migrate Entity Matrix Operations - Part 2",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/entityMatrix/entity_matrix_validation.feature",
+        "frontEnd/entityMatrix/disabled_funds.feature",
+        "frontEnd/entityMatrix/fund_company_report.feature",
+        "frontEnd/entityMatrix/filter_manager.feature"
+      ],
+      "selenium3_tags": [
+        "entityMatrix",
+        "US8470",
+        "US17377",
+        "tplus",
+        "regression03_028",
+        "reportRunner",
+        "2gP",
+        "groupTogether",
+        "regression01_011",
+        "US8036",
+        "regression04_018",
+        "frontend",
+        "US17968",
+        "US13115",
+        "regression03_053"
+      ],
+      "account_types": [],
+      "fund_types": [],
+      "test_types": [],
+      "example_scenarios": [
+        "Entity Matrix properly reflects the Entity Matrix when deselecting all, then adding 1 back in",
+        "Entity Matrix properly reflects the Entity Matrix when deselecting all, then adding 1 back in",
+        "Entity Matrix properly reflects the Entity Matrix when filtering out 4 entities. - View Rights Only",
+        "Entity Matrix properly reflects the Entity Matrix when filtering out 4 entities. - Rights For Select Accounts",
+        "Validate Entity Matrix Data and TPlus Calls for External Accounts"
+      ]
+    },
+    {
+      "key": "ST-939",
+      "epic_key": "EP-852",
+      "title": "Migrate Entity Matrix Operations - Part 3",
+      "points": 2,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/entityMatrix/dividend_accrual_report.feature",
+        "frontEnd/entityMatrix/fund_company_report.feature"
+      ],
+      "selenium3_tags": [
+        "regression01_011",
+        "dividendAccrualLogic",
+        "regression04_054",
+        "US8470",
+        "techDebt",
+        "dividendAccrualReports",
+        "DE2698",
+        "fundCompanyReports",
+        "frontendNA",
+        "US5526",
+        "frontend",
+        "reportRunner",
+        "2gP",
+        "US13115",
+        "groupTogether"
+      ],
+      "account_types": [],
+      "fund_types": [],
+      "test_types": [],
+      "example_scenarios": [
+        "Validate a Fund Company Report for all fund companies",
+        "Validate Report Requests Page UI displays correct labels and descriptions for account report",
+        "Validate Report Requests Page UI displays correct labels and descriptions",
+        "Validate Report Requests Page UI displays correct labels and descriptions for account report",
+        "Validate a Dividend Accrual Report with all data present"
+      ]
+    },
+    {
+      "key": "ST-940",
+      "epic_key": "EP-852",
+      "title": "Migrate Entity Matrix Operations - Part 4",
+      "points": 2,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/entityMatrix/dividend_accrual_report.feature"
+      ],
+      "selenium3_tags": [
+        "reportRunner",
+        "regression04_054",
+        "dividendAccrualReports",
+        "frontendNA",
+        "US5526",
+        "frontend",
+        "dividendAccrualLogic",
+        "2gP",
+        "techDebt",
+        "groupTogether"
+      ],
+      "account_types": [],
+      "fund_types": [],
+      "test_types": [],
+      "example_scenarios": [
+        "Validate a Dividend Accrual Report when multiple zero balances are present",
+        "Validate a Dividend Accrual Report when there were no balances for a fund all period",
+        "Validate a Dividend Accrual Report when there was a missing mil rate last month",
+        "Validate a Dividend Accrual Report when there was a missing mil rate to start the month",
+        "Validate a Dividend Accrual Report when there was a missing mil rate to start the month but not on current month for fund"
+      ]
+    },
+    {
+      "key": "ST-941",
+      "epic_key": "EP-852",
+      "title": "Migrate Entity Matrix Operations - Part 5",
+      "points": 2,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/entityMatrix/dividend_accrual_report.feature"
+      ],
+      "selenium3_tags": [
+        "reportRunner",
+        "regression04_054",
+        "dividendAccrualReports",
+        "frontendNA",
+        "US5526",
+        "frontend",
+        "dividendAccrualLogic",
+        "2gP",
+        "techDebt",
+        "groupTogether"
+      ],
+      "account_types": [],
+      "fund_types": [
+        "VNAV"
+      ],
+      "test_types": [],
+      "example_scenarios": [
+        "Validate a Dividend Accrual Report when a channel becomes inactive mid month",
+        "Validate a Dividend Accrual Report when there was a zero mil rate mid month",
+        "Validate a Dividend Accrual Report when the user does not have visibility to all accounts for the customer",
+        "Validate a Dividend Accrual Report for an entity",
+        "Validate a Dividend Accrual Report that was created by a user through the app (portfolio)"
+      ]
+    },
+    {
+      "key": "ST-942",
+      "epic_key": "EP-852",
+      "title": "Migrate Entity Matrix Operations - Part 6",
+      "points": 5,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/entityMatrix/transparency_plus.feature",
+        "frontEnd/entityMatrix/dividend_accrual_report.feature",
+        "frontEnd/entityMatrix/column_manager.feature"
+      ],
+      "selenium3_tags": [
+        "entityMatrix",
+        "US5522",
+        "portalTransparencyPlus",
+        "transparencyPlus",
+        "regression04_054",
+        "frontendNA",
+        "reportRunner",
+        "2gP",
+        "techDebt",
+        "groupTogether",
+        "US8036",
+        "US5525",
+        "DE3059",
+        "frontend",
+        "dividendAccrualLogic"
+      ],
+      "account_types": [],
+      "fund_types": [],
+      "test_types": [],
+      "example_scenarios": [
+        "The Dividend Accrual Report correctly displays numbers up to 99B",
+        "Reports icon is not showing up for an Entity where all channels have a zero current balance",
+        "Verify that the view name is shown in the report correctly",
+        "Div acc report uses multi day mil over month end even when problematic end date (PM FUND)",
+        "Div acc report uses multi day mil over month end even when problematic end date (AM FUND)"
+      ]
+    },
+    {
+      "key": "ST-943",
+      "epic_key": "EP-852",
+      "title": "Migrate Entity Matrix Operations - Part 7",
+      "points": 5,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/entityMatrix/transparency_plus.feature",
+        "frontEnd/entityMatrix/dividend_and_rebate_accrual_report.feature",
+        "frontEnd/entityMatrix/view_manager.feature"
+      ],
+      "selenium3_tags": [
+        "entityMatrix",
+        "dividendRebateAccrualReports",
+        "US5523",
+        "portalTransparencyPlus",
+        "transparencyPlus",
+        "reportRunner",
+        "2gP",
+        "groupTogether",
+        "US10934",
+        "regression02_038",
+        "US11213",
+        "US8036",
+        "US5525",
+        "DE3059",
+        "frontend"
+      ],
+      "account_types": [],
+      "fund_types": [
+        "SNAV"
+      ],
+      "test_types": [],
+      "example_scenarios": [
+        "The Transparency Plus button does not show for a user when the feature is not enabled",
+        "The Transparency Plus button shows for a sales rep when the feature is properly enabled",
+        "The Transparency Plus url for a given entity references active accounts",
+        "Validate clicking the T Plus Icon",
+        "Dividend and Rebate Accrual Report - Standard Scenario"
+      ]
+    },
+    {
+      "key": "ST-944",
+      "epic_key": "EP-852",
+      "title": "Migrate Entity Matrix Operations - Part 8",
+      "points": 2,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/entityMatrix/view_manager.feature"
+      ],
+      "selenium3_tags": [
+        "entityMatrix",
+        "regression03_053",
+        "US8036",
+        "entityMatrixValidation",
+        "US5523",
+        "frontend",
+        "2gP",
+        "groupTogether"
+      ],
+      "account_types": [],
+      "fund_types": [],
+      "test_types": [],
+      "example_scenarios": [
+        "The User cannot overwrite a present view",
+        "The User cannot overwrite an existing view",
+        "The User creates a new view from a default",
+        "The User can rename a view",
+        "The User can delete multiple views"
+      ]
+    },
+    {
+      "key": "ST-945",
+      "epic_key": "EP-852",
+      "title": "Migrate Entity Matrix Operations - Part 9",
+      "points": 2,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/entityMatrix/gain_loss_report.feature",
+        "frontEnd/entityMatrix/view_manager.feature",
+        "frontEnd/entityMatrix/fund_company_report_sad_path.feature"
+      ],
+      "selenium3_tags": [
+        "gainLossReports",
+        "entityMatrix",
+        "entityGainLossReports",
+        "regression01_011",
+        "regression03_053",
+        "US8036",
+        "entityMatrixValidation",
+        "US8470",
+        "US5523",
+        "regression04_014",
+        "DE2698",
+        "fundCompanyReports",
+        "frontendNA",
+        "US5526",
+        "frontend"
+      ],
+      "account_types": [
+        "FICA"
+      ],
+      "fund_types": [],
+      "test_types": [],
+      "example_scenarios": [
+        "A View Only user Adds columns, filters out entities, sorts, and saves the view",
+        "A User with minimal entities filters, adds columns, sorts",
+        "A Sales Rep can create and select a view and have it reflect accurately on the Entity Matrix",
+        "Validate a Fund Company Report will not run without channel closing balances within the correct timesapan",
+        "Validate Report Requests Page UI displays correct labels and descriptions"
+      ]
+    },
+    {
+      "key": "ST-946",
+      "epic_key": "EP-852",
+      "title": "Migrate Entity Matrix Operations - Part 10",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/entityMatrix/gain_loss_report.feature",
+        "frontEnd/entityMatrix/entity_matrix.feature"
+      ],
+      "selenium3_tags": [
+        "US5617",
+        "gainLossReports",
+        "entityMatrix",
+        "entityGainLossReports",
+        "DE2097",
+        "entityMatrixValidation",
+        "US8036",
+        "regression04_014",
+        "US5524",
+        "regression04_006",
+        "frontendNA",
+        "US5526",
+        "frontend",
+        "2gP"
+      ],
+      "account_types": [],
+      "fund_types": [],
+      "test_types": [],
+      "example_scenarios": [
+        "Verify error message when CCB not present prior to Gain Loss Report End Date (portfolio)",
+        "Verify that the filters applied on the accounts are reflected in the report accurately",
+        "Verify that the view name is shown in the report correctly",
+        "A Sales Rep user can view the Gain Loss Report for an entity",
+        "A Sales Rep user cannot access the Portfolio Reports button"
+      ]
+    },
+    {
+      "key": "ST-947",
+      "epic_key": "EP-852",
+      "title": "Migrate Entity Matrix Operations - Part 11",
+      "points": 2,
+      "scenario_count": 9,
+      "selenium3_files": [
+        "frontEnd/entityMatrix/entity_matrix.feature",
+        "frontEnd/entityMatrix/column_manager_currencies.feature"
+      ],
+      "selenium3_tags": [
+        "US5617",
+        "entityMatrix",
+        "DE2097",
+        "entityMatrixValidation",
+        "US8036",
+        "US5886",
+        "US5524",
+        "admin",
+        "regression04_006",
+        "isolated02_008",
+        "frontend",
+        "2gP",
+        "columnManagerCurrencies",
+        "groupTogetherCurrencyMods"
+      ],
+      "account_types": [
+        "DIRECT"
+      ],
+      "fund_types": [],
+      "test_types": [],
+      "example_scenarios": [
+        "Validate the Entity Matrix and entity sub-grid for a user with view, trade and approve rights to a selection of accounts",
+        "Validate the Entity Matrix and entity sub-grid for a user with view and approve rights",
+        "Validate the Entity Matrix and entity sub-grid for a user with view and approve rights",
+        "Validate the Entity Matrix and entity sub-grid for a sales rep",
+        "Validate the Entity Matrix for 'new' currencies"
+      ]
+    },
+    {
+      "key": "ST-948",
+      "epic_key": "EP-852",
+      "title": "Migrate Fund Matrix Operations - Part 1",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/fundMatrix/fund_matrix.feature",
+        "frontEnd/fundMatrix/filter_manager.feature"
+      ],
+      "selenium3_tags": [
+        "US0011",
+        "US5003",
+        "regression02_019",
+        "run",
+        "frontEndTestCases",
+        "fundMatrix",
+        "regression02_024",
+        "US8341",
+        "frontend017",
+        "frontend",
+        "2gP"
+      ],
+      "account_types": [
+        "CLEARING"
+      ],
+      "fund_types": [
+        "VNAV"
+      ],
+      "test_types": [
+        "Purchase"
+      ],
+      "example_scenarios": [
+        "Save Custom View from a Default View",
+        "Filter by Fund",
+        "Unfilter by Fund",
+        "Filter by Currency",
+        "Filter by Domicile"
+      ]
+    },
+    {
+      "key": "ST-949",
+      "epic_key": "EP-852",
+      "title": "Migrate Fund Matrix Operations - Part 2",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/fundMatrix/fund_matrix.feature",
+        "frontEnd/fundMatrix/fund_history.feature"
+      ],
+      "selenium3_tags": [
+        "regression01_037",
+        "US5003",
+        "regression02_019",
+        "US4321",
+        "DE1929",
+        "US6751",
+        "run",
+        "frontEndTestCases",
+        "fundMatrix",
+        "US8341",
+        "frontendNA",
+        "2gP"
+      ],
+      "account_types": [
+        "CUSTODY",
+        "CLEARING"
+      ],
+      "fund_types": [
+        "VNAV",
+        "SNAV"
+      ],
+      "test_types": [
+        "Redemption",
+        "Purchase"
+      ],
+      "example_scenarios": [
+        "A user with \"Approve\" rights is able to approve a purchase ticket with VNAV (Account: No Approval) - Fund MO Source",
+        "A user with \"Trade\" rights is able to submit a purchase ticket with VNAV (Account: Dual Authorization or Approval) - Fund MO Source",
+        "Validate a Custody VNAV Purchase TXPort - Fund MO Source",
+        "Validate a Clearing SNAV Redemption TXPort - Fund MO Source",
+        "A user with \"Approve\" rights is able to approve a redemption ticket with SNAV (Account: No Approval) - Fund MO Source"
+      ]
+    },
+    {
+      "key": "ST-950",
+      "epic_key": "EP-852",
+      "title": "Migrate Fund Matrix Operations - Part 3",
+      "points": 3,
+      "scenario_count": 10,
+      "selenium3_files": [
+        "frontEnd/fundMatrix/column_manager.feature",
+        "frontEnd/fundMatrix/fund_history.feature"
+      ],
+      "selenium3_tags": [
+        "regression01_037",
+        "columnManager",
+        "US0031",
+        "US4321",
+        "DE1929",
+        "US6751",
+        "frontEndTestCases",
+        "fundMatrix",
+        "nextGenDataValidation",
+        "frontend014",
+        "frontendNA",
+        "regression03_028",
+        "frontend",
+        "2gP"
+      ],
+      "account_types": [],
+      "fund_types": [
+        "VNAV",
+        "SNAV"
+      ],
+      "test_types": [],
+      "example_scenarios": [
+        "Validate the Export for a Stable NAV Price = 10 Fund Works as expected",
+        "Validate the Export for a VNAV Fund Works as expected",
+        "Validate the Export for a VNAV Fund is correct with an EOD ingest",
+        "Manual entry of a Fund ID that does not exist returns an appropriate message",
+        "Validate the Export for an ASNAV Fund Works as expected"
+      ]
+    }
+  ]
+}
